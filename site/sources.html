@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sources and licenses — Open Market Scout</title><meta name="description" content="Free, open-source housing-market map built from free public data.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="sources">
+<header><h1>Open Market Scout</h1><nav><a href="index.html">Metros</a><a href="sources.html">Sources</a><a href="pricing.html">Pricing</a><a href="about.html">About</a></nav></header>
+<main>
+<h2>Sources and licenses</h2>
+<p>Every number on this site comes from a public file listed below, through a script anyone can re-run. Raw files are not republished; the site shows derived, metro-level figures only. The full list with file names, retrieval dates and checksums is in <a href="data/sources.json">data/sources.json</a>.</p>
+<ul>
+<li><b>Zillow Research</b> (home values ZHVI, rents ZORI): Data Provided by Zillow Group. Free site only. No Zillow logo; no relationship implied.</li>
+<li><b>Realtor.com® Economic Research</b> (listings, days on market, price cuts): <a href="https://www.realtor.com/research/data/">https://www.realtor.com/research/data/</a>. Free site only.</li>
+<li><b>FHFA</b> house price index; <b>U.S. Census Bureau</b> (ACS 1-year median household income, population estimates, CBSA delineations); <b>BEA</b> per-capita personal income; <b>BLS</b> local unemployment: U.S. government public-domain data.</li>
+<li><b>Freddie Mac PMMS via FRED</b>: 30-year mortgage rate, with attribution.</li>
+</ul>
+<h2>Forecast backtest</h2>
+<p>The paid forecast uses only government inputs plus the Freddie Mac rate. Its walk-forward backtest summary is public: <a href="data/backtest.json">data/backtest.json</a>.</p>
+</main>
+<footer>
+<p class="testnote">Paid Agent key: Test mode, no real charges yet.</p>
+<p>Data Provided by Zillow Group · <a href="https://www.realtor.com/research/data/">Realtor.com® Economic Research</a> (https://www.realtor.com/research/data/) · FHFA · U.S. Census Bureau · BEA · BLS · Freddie Mac PMMS via FRED.</p>
+<p>Open Market Scout shows model output and historical data for general information only. It is not investment, tax, or legal advice and not a prediction of any home's value. Figures can be revised or wrong. Code is AGPL-3.0-only; data keeps its owners' terms (see <a href="sources.html">Sources</a>). Not affiliated with or endorsed by Zillow Group or Realtor.com.</p>
+</footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

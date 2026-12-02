@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Market Scout — metro housing market table</title><meta name="description" content="Free, open-source housing-market map built from free public data.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="index">
+<header><h1>Open Market Scout</h1><nav><a href="index.html">Metros</a><a href="sources.html">Sources</a><a href="pricing.html">Pricing</a><a href="about.html">About</a></nav></header>
+<main>
+<h2>Metro housing indicators</h2>
+<p class="note" id="asof">Loading…</p>
+<p>Click a column to sort. "Value vs income history" compares a metro with its own 2000-2024 average, not with other metros. Scores rank metros against each other; they are not forecasts.</p>
+<div class="controls">
+<label>Search <input id="q" type="search" placeholder="e.g. Dallas"></label>
+<label>Min. population <select id="minpop"><option value="0">All</option><option value="100000">100k+</option><option value="250000" selected>250k+</option><option value="1000000">1M+</option></select></label>
+<label>Type <select id="type"><option value="">All</option><option value="metro">Metropolitan</option><option value="micro">Micropolitan</option></select></label>
+<span class="note" id="count"></span></div>
+<div class="tablewrap"><table><thead><tr></tr></thead><tbody></tbody></table></div>
+</main>
+<footer>
+<p class="testnote">Paid Agent key: Test mode, no real charges yet.</p>
+<p>Data Provided by Zillow Group · <a href="https://www.realtor.com/research/data/">Realtor.com® Economic Research</a> (https://www.realtor.com/research/data/) · FHFA · U.S. Census Bureau · BEA · BLS · Freddie Mac PMMS via FRED.</p>
+<p>Open Market Scout shows model output and historical data for general information only. It is not investment, tax, or legal advice and not a prediction of any home's value. Figures can be revised or wrong. Code is AGPL-3.0-only; data keeps its owners' terms (see <a href="sources.html">Sources</a>). Not affiliated with or endorsed by Zillow Group or Realtor.com.</p>
+</footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

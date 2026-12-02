@@ -1,0 +1,39 @@
+{
+  "name": "open-market-scout",
+  "version": "0.1.0",
+  "mcpName": "io.github.jp903/open-market-scout",
+  "description": "Free, open-source housing-market map and MCP server built from free public data.",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "bin": { "open-market-scout-mcp": "dist/src/mcp.js", "open-market-scout": "dist/src/cli.js" },
+  "files": ["dist", "site/data", "README.md", "LICENSE", "DATA_LICENSES.md", "server.json", "llms.txt", "!dist/tests", "!dist/scripts"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "pipeline": "tsx pipeline/run.ts",
+    "pipeline:download": "tsx pipeline/run.ts --download",
+    "build:site": "tsx scripts/build-site.ts",
+    "build:mcpb": "npm run build && tsx scripts/build-mcpb.ts",
+    "mcp:smoke": "npm run build && tsx scripts/mcp-smoke.ts",
+    "hosted": "tsx src/hosted/server.ts",
+    "check:license": "tsx scripts/check-license.ts",
+    "check:wording": "tsx scripts/check-wording.ts",
+    "check:secrets": "tsx scripts/check-secrets.ts",
+    "check:spdx": "tsx scripts/check-spdx.ts",
+    "check:nobank": "tsx scripts/check-nobank.ts",
+    "check:site": "npm run build:site && tsx scripts/check-site.ts",
+    "check:tieout": "python3 -I scripts/golden/tieout.py",
+    "check:all": "tsx scripts/check-all.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^2.0.0"
+  }
+}

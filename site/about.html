@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About — Open Market Scout</title><meta name="description" content="Free, open-source housing-market map built from free public data.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="about">
+<header><h1>Open Market Scout</h1><nav><a href="index.html">Metros</a><a href="sources.html">Sources</a><a href="pricing.html">Pricing</a><a href="about.html">About</a></nav></header>
+<main>
+<h2>About</h2>
+<p>Open Market Scout is a free, open-source way to see where each U.S. metro housing market stands against its own history: how high prices are relative to income and rent, how many homes are listed compared with before 2020, how long they take to move, and how often prices are cut. It answers the same kinds of questions paid forecast apps answer, using only free public data you can check.</p>
+<h2>How to read it</h2>
+<ul><li><b>Value vs income history</b>: today's price-to-income ratio divided by that metro's 2000-2024 average, minus 1.</li>
+<li><b>Listings vs 2017-19</b>: active listings compared with the same month's 2017-2019 average.</li>
+<li><b>Payment / income</b>: estimated monthly cost (80% loan, 30 years, latest Freddie Mac rate, plus an assumed 1.1% of value per year for tax and insurance) divided by monthly median household income. These are assumptions, not a quote.</li>
+<li><b>Score and Growth</b>: percentile-rank composites across metros. 50 is typical.</li></ul>
+<h2>Limits</h2>
+<p>Missing values show "–". Metros under 65,000 people have no ACS 1-year income. FHFA publishes split metros (such as New York or Dallas) only by division, so no metro-level index exists for them. Income history uses county data summed to each metro and ends in 2024. Building permits and vacancy are not included yet.</p>
+<p>Code: AGPL-3.0-only. Contact: <a href="mailto:jp@msascoutai.com">jp@msascoutai.com</a>.</p>
+</main>
+<footer>
+<p class="testnote">Paid Agent key: Test mode, no real charges yet.</p>
+<p>Data Provided by Zillow Group · <a href="https://www.realtor.com/research/data/">Realtor.com® Economic Research</a> (https://www.realtor.com/research/data/) · FHFA · U.S. Census Bureau · BEA · BLS · Freddie Mac PMMS via FRED.</p>
+<p>Open Market Scout shows model output and historical data for general information only. It is not investment, tax, or legal advice and not a prediction of any home's value. Figures can be revised or wrong. Code is AGPL-3.0-only; data keeps its owners' terms (see <a href="sources.html">Sources</a>). Not affiliated with or endorsed by Zillow Group or Realtor.com.</p>
+</footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

@@ -1,0 +1,7 @@
+# Open Market Scout
+> Free, open-source U.S. metro housing-market indicators from free public data, plus an MCP server. Model output and historical data only; not advice.
+
+- Site data: site/data/metros.json (one row per CBSA), site/data/series/<cbsa>.json, site/data/sources.json
+- MCP server: node dist/src/mcp.js (stdio). Free tools: market_snapshot, compare_metros, rank_metros, metro_history, explain_metric, data_sources. Paid: forecast_12m, bulk_export (Agent key; Test mode, no real charges yet).
+- Every response has assumptions[], sources[], disclaimer. Attribution: Data Provided by Zillow Group; Realtor.com® Economic Research (https://www.realtor.com/research/data/); FHFA, Census, BEA, BLS; Freddie Mac PMMS via FRED.
+- Licenses: DATA_LICENSES.md. Code: AGPL-3.0-only.

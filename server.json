@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jp903/open-market-scout",
+  "description": "Free housing-market indicators for U.S. metros from free public data; paid 12-month model estimate.",
+  "repository": {
+    "url": "https://github.com/jp903/open-market-scout",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/jp903/open-market-scout/releases/download/v0.1.0/open-market-scout-0.1.0.mcpb",
+      "fileSha256": "73e290a804f087ec602a72b75749be9a769fc3dca33fa0c215a0b5a9431d54d3",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

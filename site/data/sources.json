@@ -1,0 +1,180 @@
+{
+ "attribution": "Data Provided by Zillow Group · Realtor.com® Economic Research (https://www.realtor.com/research/data/) · FHFA · U.S. Census Bureau · BEA · BLS · Freddie Mac PMMS via FRED",
+ "disclaimer": "Open Market Scout shows model output and historical data for general information only. It is not investment, tax, or legal advice and not a prediction of any home's value. Figures can be revised or wrong; check the source files.",
+ "sources": [
+  {
+   "id": "zillow",
+   "name": "Zillow Research (ZHVI, ZORI)",
+   "license": "Zillow Terms of Use; attribution 'Data Provided by Zillow Group'; free tier only",
+   "tier": "free",
+   "url": "https://www.zillow.com/research/data/",
+   "files": [
+    {
+     "file": "zillow_metro_zhvi_mid_sa_month.csv",
+     "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Metro_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month.csv",
+     "vintage": "through 2026-10",
+     "retrieved": "2026-12-02",
+     "sha256": "3c46d2ca278c39a3d6d90ae369fa8178eda73587b4a1f4147db308f55ebd42a1"
+    },
+    {
+     "file": "zillow_metro_zhvi_sfr_month.csv",
+     "url": "https://files.zillowstatic.com/research/public_csvs/zhvi/Metro_zhvi_uc_sfr_tier_0.33_0.67_sm_sa_month.csv",
+     "vintage": "through 2026-10",
+     "retrieved": "2026-12-02",
+     "sha256": "2c0b396248f93cd4eca791bf65e3629af90aa9b2e1674ce2de575e10c4d35f6d"
+    },
+    {
+     "file": "zillow_metro_zori_month.csv",
+     "url": "https://files.zillowstatic.com/research/public_csvs/zori/Metro_zori_uc_sfrcondomfr_sm_month.csv",
+     "vintage": "through 2026-10",
+     "retrieved": "2026-12-02",
+     "sha256": "a02ae5e8abaa692f411276fe75714c5148cae0a09cdaa687638241a86b212036"
+    }
+   ]
+  },
+  {
+   "id": "acs",
+   "name": "Census ACS 1-year, B19013 median household income",
+   "license": "U.S. government work, public domain",
+   "tier": "paid-ok",
+   "url": "https://www.census.gov/programs-surveys/acs",
+   "files": [
+    {
+     "file": "acs1_2021_b19013.dat",
+     "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/1YRData/acsdt1y2021-b19013.dat",
+     "vintage": "ACS 2021 1-year",
+     "retrieved": "2026-12-02",
+     "sha256": "fe172b34d6fa8272013a8f597ebcdbaa7c3ff0773ac01c5d22024a718bc10cd7"
+    },
+    {
+     "file": "acs1_2022_b19013.dat",
+     "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/1YRData/acsdt1y2022-b19013.dat",
+     "vintage": "ACS 2022 1-year",
+     "retrieved": "2026-12-02",
+     "sha256": "ff4318d2222fac54eddce6e7e0d8766335e292e08539c4bc3dbfaa453d5190c3"
+    },
+    {
+     "file": "acs1_2023_b19013.dat",
+     "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b19013.dat",
+     "vintage": "ACS 2023 1-year",
+     "retrieved": "2026-12-02",
+     "sha256": "20530c33c93443062505a438df45917d61195bb07462a69701b4cce793cd556d"
+    },
+    {
+     "file": "acs1_2024_b19013.dat",
+     "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b19013.dat",
+     "vintage": "ACS 2024 1-year",
+     "retrieved": "2026-12-02",
+     "sha256": "f78748dc0221551890494e08d8239d7aecbfff9777e96a18d24f5df6a570cd86"
+    }
+   ]
+  },
+  {
+   "id": "bea",
+   "name": "BEA CAINC1 per-capita personal income (county, aggregated to CBSA)",
+   "license": "U.S. government work, public domain",
+   "tier": "paid-ok",
+   "url": "https://www.bea.gov/data/income-saving/personal-income-county-metro-and-other-areas",
+   "files": [
+    {
+     "file": "bea_cainc1.zip",
+     "url": "https://apps.bea.gov/regional/zip/CAINC1.zip",
+     "vintage": "1969-2024",
+     "retrieved": "2026-12-02",
+     "sha256": "e1465c8b0e7e75f541241fe2fa64364b784dd6d2223901f9d576c4c5d49480b5"
+    }
+   ]
+  },
+  {
+   "id": "realtor",
+   "name": "Realtor.com Economic Research data library",
+   "license": "Attribution 'Realtor.com® Economic Research'; free tier only",
+   "tier": "free",
+   "url": "https://www.realtor.com/research/data/",
+   "files": [
+    {
+     "file": "realtor_inventory_metro_history.csv",
+     "url": "https://econdata.s3-us-west-2.amazonaws.com/Reports/Core/RDC_Inventory_Core_Metrics_Metro_History.csv",
+     "vintage": "through 2026-10",
+     "retrieved": "2026-12-02",
+     "sha256": "4fb7b03056fe9718d597ca7705d8468352a74667d88ed2cd610eca64849b8b89"
+    }
+   ]
+  },
+  {
+   "id": "pmms",
+   "name": "Freddie Mac PMMS 30-yr rate via FRED (MORTGAGE30US)",
+   "license": "Freddie Mac; attribution 'Freddie Mac PMMS via FRED'",
+   "tier": "paid-ok",
+   "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
+   "files": [
+    {
+     "file": "fred_mortgage30us.csv",
+     "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US",
+     "vintage": "through 2026-11-25",
+     "retrieved": "2026-12-02",
+     "sha256": "8a730e8c57d36088f47bd71070fba6dc036d4ae359f7627886c339eb40f08123"
+    }
+   ]
+  },
+  {
+   "id": "bls",
+   "name": "BLS Local Area Unemployment Statistics (metro)",
+   "license": "U.S. government work, public domain",
+   "tier": "paid-ok",
+   "url": "https://www.bls.gov/lau/",
+   "files": [
+    {
+     "file": "bls_la_data_60_metro.txt",
+     "url": "https://download.bls.gov/pub/time.series/la/la.data.60.Metro",
+     "vintage": "through 2026-10",
+     "retrieved": "2026-12-02",
+     "sha256": "a298b662dacccde1966b68bb518b780d3dcc7704a41784aff04da9318f150a66"
+    },
+    {
+     "file": "bls_la_area.txt",
+     "url": "https://download.bls.gov/pub/time.series/la/la.area",
+     "vintage": "area codes",
+     "retrieved": "2026-12-02",
+     "sha256": "7f1dcbd6a2506d92d65641609cf08bd04f0a534503c6d0f23497f284dce1fc45"
+    }
+   ]
+  },
+  {
+   "id": "fhfa",
+   "name": "FHFA House Price Index (all-transactions, metro)",
+   "license": "U.S. government work, public domain",
+   "tier": "paid-ok",
+   "url": "https://www.fhfa.gov/data/hpi/datasets",
+   "files": [
+    {
+     "file": "fhfa_hpi_at_metro.csv",
+     "url": "https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_metro.csv",
+     "vintage": "through 2026Q3",
+     "retrieved": "2026-12-02",
+     "sha256": "2423ac15038f05a59621da26f2d66e42849a00e9df179771beb1478598f5a210"
+    }
+   ]
+  },
+  {
+   "id": "census_pop",
+   "name": "Census Population Estimates, CBSA totals 2020-2024",
+   "license": "U.S. government work, public domain",
+   "tier": "paid-ok",
+   "url": "https://www.census.gov/data/datasets/time-series/demo/popest/2020s-total-metro-and-micro-statistical-areas.html",
+   "files": [
+    {
+     "file": "census_cbsa_est2024_alldata.csv",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/metro/totals/cbsa-est2024-alldata.csv",
+     "vintage": "vintage 2024 (released 2025)",
+     "retrieved": "2026-12-02",
+     "sha256": "8bb9e59c3193ce1fc4f1bd08308fe435b2840d0a80a521f51db99b4185d28ea0"
+    }
+   ]
+  }
+ ],
+ "notes": [
+  "hpi_method division-weighted: 13 CBSAs where FHFA publishes only metropolitan divisions; CBSA index = chain-linked quarterly growth of the division indexes weighted by Census 2024 division population, base 100 at the first common quarter on or after 1995Q1. ",
+  "Zillow regions unmatched to a CBSA: 40 (see data/crosswalk_unmatched.json)"
+ ]
+}

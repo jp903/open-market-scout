@@ -1,0 +1,128 @@
+{
+ "test_years": [
+  2012,
+  2025
+ ],
+ "n_obs": 20897,
+ "model": {
+  "mae": 0.03574193521630349,
+  "rmse": 0.051831629801264364,
+  "corr": 0.3483947511401915,
+  "sign_hit_rate": 0.8957266593290903
+ },
+ "naive_trailing_4q": {
+  "mae": 0.03758740741476391,
+  "rmse": 0.05473227921705144,
+  "corr": 0.42244691143642354,
+  "sign_hit_rate": 0.8735703689524812
+ },
+ "model_beats_naive": true,
+ "residual_quantiles": {
+  "large": {
+   "n": 2915,
+   "q10": -0.03572030197405998,
+   "q90": 0.07556986070096677
+  },
+  "other": {
+   "n": 17982,
+   "q10": -0.047534370496823165,
+   "q90": 0.06761584339250629
+  }
+ },
+ "features": [
+  "growth_4q",
+  "growth_12q_annualized",
+  "income_overvaluation",
+  "unemployment_change_1y",
+  "mortgage_rate_change_1y"
+ ],
+ "lambda": 10,
+ "by_year": [
+  {
+   "year": 2012,
+   "n": 1520,
+   "model_mae": 0.029082791779418717,
+   "naive_mae": 0.0373397662890037
+  },
+  {
+   "year": 2013,
+   "n": 1520,
+   "model_mae": 0.027358458233713336,
+   "naive_mae": 0.027420042907056005
+  },
+  {
+   "year": 2014,
+   "n": 1520,
+   "model_mae": 0.025358486702022728,
+   "naive_mae": 0.027852312272358817
+  },
+  {
+   "year": 2015,
+   "n": 1520,
+   "model_mae": 0.023056471192249215,
+   "naive_mae": 0.020189579065033537
+  },
+  {
+   "year": 2016,
+   "n": 1520,
+   "model_mae": 0.02191511261013818,
+   "naive_mae": 0.020991355403144136
+  },
+  {
+   "year": 2017,
+   "n": 1520,
+   "model_mae": 0.02026936356333044,
+   "naive_mae": 0.020803129639502798
+  },
+  {
+   "year": 2018,
+   "n": 1520,
+   "model_mae": 0.017689667415711516,
+   "naive_mae": 0.021213529758025308
+  },
+  {
+   "year": 2019,
+   "n": 1520,
+   "model_mae": 0.019056261061923957,
+   "naive_mae": 0.01644269072904844
+  },
+  {
+   "year": 2020,
+   "n": 1520,
+   "model_mae": 0.09606884334277713,
+   "naive_mae": 0.07598452568864833
+  },
+  {
+   "year": 2021,
+   "n": 1519,
+   "model_mae": 0.06327203824617221,
+   "naive_mae": 0.06496776996807269
+  },
+  {
+   "year": 2022,
+   "n": 1519,
+   "model_mae": 0.06697176533684303,
+   "naive_mae": 0.09806707473224642
+  },
+  {
+   "year": 2023,
+   "n": 1519,
+   "model_mae": 0.03728047259259315,
+   "naive_mae": 0.03554083613608341
+  },
+  {
+   "year": 2024,
+   "n": 1520,
+   "model_mae": 0.02581368774569122,
+   "naive_mae": 0.029740766507242777
+  },
+  {
+   "year": 2025,
+   "n": 1140,
+   "model_mae": 0.024397145930651544,
+   "naive_mae": 0.02710657210706051
+  }
+ ],
+ "note": "Summary statistics only; per-metro forecasts are not published on the free site.",
+ "disclaimer": "Open Market Scout shows model output and historical data for general information only. It is not investment, tax, or legal advice and not a prediction of any home's value. Figures can be revised or wrong; check the source files."
+}

@@ -1,0 +1,4272 @@
+{
+ "New York, NY": {
+  "cbsa": "35620",
+  "cbsa_title": "New York-Newark-Jersey City, NY-NJ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Los Angeles, CA": {
+  "cbsa": "31080",
+  "cbsa_title": "Los Angeles-Long Beach-Anaheim, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Chicago, IL": {
+  "cbsa": "16980",
+  "cbsa_title": "Chicago-Naperville-Elgin, IL-IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dallas, TX": {
+  "cbsa": "19100",
+  "cbsa_title": "Dallas-Fort Worth-Arlington, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Houston, TX": {
+  "cbsa": "26420",
+  "cbsa_title": "Houston-Pasadena-The Woodlands, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Washington, DC": {
+  "cbsa": "47900",
+  "cbsa_title": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Philadelphia, PA": {
+  "cbsa": "37980",
+  "cbsa_title": "Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Miami, FL": {
+  "cbsa": "33100",
+  "cbsa_title": "Miami-Fort Lauderdale-West Palm Beach, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Atlanta, GA": {
+  "cbsa": "12060",
+  "cbsa_title": "Atlanta-Sandy Springs-Roswell, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Boston, MA": {
+  "cbsa": "14460",
+  "cbsa_title": "Boston-Cambridge-Newton, MA-NH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Phoenix, AZ": {
+  "cbsa": "38060",
+  "cbsa_title": "Phoenix-Mesa-Chandler, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "San Francisco, CA": {
+  "cbsa": "41860",
+  "cbsa_title": "San Francisco-Oakland-Fremont, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Riverside, CA": {
+  "cbsa": "40140",
+  "cbsa_title": "Riverside-San Bernardino-Ontario, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Detroit, MI": {
+  "cbsa": "19820",
+  "cbsa_title": "Detroit-Warren-Dearborn, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Seattle, WA": {
+  "cbsa": "42660",
+  "cbsa_title": "Seattle-Tacoma-Bellevue, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Minneapolis, MN": {
+  "cbsa": "33460",
+  "cbsa_title": "Minneapolis-St. Paul-Bloomington, MN-WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "San Diego, CA": {
+  "cbsa": "41740",
+  "cbsa_title": "San Diego-Chula Vista-Carlsbad, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tampa, FL": {
+  "cbsa": "45300",
+  "cbsa_title": "Tampa-St. Petersburg-Clearwater, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Denver, CO": {
+  "cbsa": "19740",
+  "cbsa_title": "Denver-Aurora-Centennial, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Baltimore, MD": {
+  "cbsa": "12580",
+  "cbsa_title": "Baltimore-Columbia-Towson, MD",
+  "rule": "unique first-principal-city + state"
+ },
+ "St. Louis, MO": {
+  "cbsa": "41180",
+  "cbsa_title": "St. Louis, MO-IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Orlando, FL": {
+  "cbsa": "36740",
+  "cbsa_title": "Orlando-Kissimmee-Sanford, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Charlotte, NC": {
+  "cbsa": "16740",
+  "cbsa_title": "Charlotte-Concord-Gastonia, NC-SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "San Antonio, TX": {
+  "cbsa": "41700",
+  "cbsa_title": "San Antonio-New Braunfels, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Portland, OR": {
+  "cbsa": "38900",
+  "cbsa_title": "Portland-Vancouver-Hillsboro, OR-WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sacramento, CA": {
+  "cbsa": "40900",
+  "cbsa_title": "Sacramento-Roseville-Folsom, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pittsburgh, PA": {
+  "cbsa": "38300",
+  "cbsa_title": "Pittsburgh, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cincinnati, OH": {
+  "cbsa": "17140",
+  "cbsa_title": "Cincinnati, OH-KY-IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Austin, TX": {
+  "cbsa": "12420",
+  "cbsa_title": "Austin-Round Rock-San Marcos, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Las Vegas, NV": {
+  "cbsa": "29820",
+  "cbsa_title": "Las Vegas-Henderson-North Las Vegas, NV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kansas City, MO": {
+  "cbsa": "28140",
+  "cbsa_title": "Kansas City, MO-KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Columbus, OH": {
+  "cbsa": "18140",
+  "cbsa_title": "Columbus, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Indianapolis, IN": {
+  "cbsa": "26900",
+  "cbsa_title": "Indianapolis-Carmel-Greenwood, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cleveland, OH": {
+  "cbsa": "17410",
+  "cbsa_title": "Cleveland, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "San Jose, CA": {
+  "cbsa": "41940",
+  "cbsa_title": "San Jose-Sunnyvale-Santa Clara, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Nashville, TN": {
+  "cbsa": "34980",
+  "cbsa_title": "Nashville-Davidson--Murfreesboro--Franklin, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Virginia Beach, VA": {
+  "cbsa": "47260",
+  "cbsa_title": "Virginia Beach-Chesapeake-Norfolk, VA-NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Providence, RI": {
+  "cbsa": "39300",
+  "cbsa_title": "Providence-Warwick, RI-MA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jacksonville, FL": {
+  "cbsa": "27260",
+  "cbsa_title": "Jacksonville, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Milwaukee, WI": {
+  "cbsa": "33340",
+  "cbsa_title": "Milwaukee-Waukesha, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Oklahoma City, OK": {
+  "cbsa": "36420",
+  "cbsa_title": "Oklahoma City, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Raleigh, NC": {
+  "cbsa": "39580",
+  "cbsa_title": "Raleigh-Cary, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Memphis, TN": {
+  "cbsa": "32820",
+  "cbsa_title": "Memphis, TN-MS-AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Richmond, VA": {
+  "cbsa": "40060",
+  "cbsa_title": "Richmond, VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Louisville, KY": {
+  "cbsa": "31140",
+  "cbsa_title": "Louisville/Jefferson County, KY-IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "New Orleans, LA": {
+  "cbsa": "35380",
+  "cbsa_title": "New Orleans-Metairie, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Salt Lake City, UT": {
+  "cbsa": "41620",
+  "cbsa_title": "Salt Lake City-Murray, UT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hartford, CT": {
+  "cbsa": "25540",
+  "cbsa_title": "Hartford-West Hartford-East Hartford, CT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Buffalo, NY": {
+  "cbsa": "15380",
+  "cbsa_title": "Buffalo-Cheektowaga, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Birmingham, AL": {
+  "cbsa": "13820",
+  "cbsa_title": "Birmingham, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rochester, NY": {
+  "cbsa": "40380",
+  "cbsa_title": "Rochester, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Grand Rapids, MI": {
+  "cbsa": "24340",
+  "cbsa_title": "Grand Rapids-Wyoming-Kentwood, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tucson, AZ": {
+  "cbsa": "46060",
+  "cbsa_title": "Tucson, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Urban Honolulu, HI": {
+  "cbsa": "46520",
+  "cbsa_title": "Urban Honolulu, HI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tulsa, OK": {
+  "cbsa": "46140",
+  "cbsa_title": "Tulsa, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fresno, CA": {
+  "cbsa": "23420",
+  "cbsa_title": "Fresno, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Worcester, MA": {
+  "cbsa": "49340",
+  "cbsa_title": "Worcester, MA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Omaha, NE": {
+  "cbsa": "36540",
+  "cbsa_title": "Omaha, NE-IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bridgeport, CT": {
+  "cbsa": "14860",
+  "cbsa_title": "Bridgeport-Stamford-Danbury, CT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greenville, SC": {
+  "cbsa": "24860",
+  "cbsa_title": "Greenville-Anderson-Greer, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Albuquerque, NM": {
+  "cbsa": "10740",
+  "cbsa_title": "Albuquerque, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bakersfield, CA": {
+  "cbsa": "12540",
+  "cbsa_title": "Bakersfield-Delano, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Albany, NY": {
+  "cbsa": "10580",
+  "cbsa_title": "Albany-Schenectady-Troy, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Knoxville, TN": {
+  "cbsa": "28940",
+  "cbsa_title": "Knoxville, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Baton Rouge, LA": {
+  "cbsa": "12940",
+  "cbsa_title": "Baton Rouge, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "McAllen, TX": {
+  "cbsa": "32580",
+  "cbsa_title": "McAllen-Edinburg-Mission, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "New Haven, CT": {
+  "cbsa": "35300",
+  "cbsa_title": "New Haven, CT",
+  "rule": "unique first-principal-city + state"
+ },
+ "El Paso, TX": {
+  "cbsa": "21340",
+  "cbsa_title": "El Paso, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Allentown, PA": {
+  "cbsa": "10900",
+  "cbsa_title": "Allentown-Bethlehem-Easton, PA-NJ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Oxnard, CA": {
+  "cbsa": "37100",
+  "cbsa_title": "Oxnard-Thousand Oaks-Ventura, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Columbia, SC": {
+  "cbsa": "17900",
+  "cbsa_title": "Columbia, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "North Port, FL": {
+  "cbsa": "35840",
+  "cbsa_title": "North Port-Bradenton-Sarasota, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Charleston, SC": {
+  "cbsa": "16700",
+  "cbsa_title": "Charleston-North Charleston, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greensboro, NC": {
+  "cbsa": "24660",
+  "cbsa_title": "Greensboro-High Point, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Stockton, CA": {
+  "cbsa": "44700",
+  "cbsa_title": "Stockton-Lodi, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cape Coral, FL": {
+  "cbsa": "15980",
+  "cbsa_title": "Cape Coral-Fort Myers, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Boise City, ID": {
+  "cbsa": "14260",
+  "cbsa_title": "Boise City, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Colorado Springs, CO": {
+  "cbsa": "17820",
+  "cbsa_title": "Colorado Springs, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Little Rock, AR": {
+  "cbsa": "30780",
+  "cbsa_title": "Little Rock-North Little Rock-Conway, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lakeland, FL": {
+  "cbsa": "29460",
+  "cbsa_title": "Lakeland-Winter Haven, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Akron, OH": {
+  "cbsa": "10420",
+  "cbsa_title": "Akron, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Des Moines, IA": {
+  "cbsa": "19780",
+  "cbsa_title": "Des Moines-West Des Moines, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Springfield, MA": {
+  "cbsa": "44140",
+  "cbsa_title": "Springfield, MA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ogden, UT": {
+  "cbsa": "36260",
+  "cbsa_title": "Ogden, UT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Madison, WI": {
+  "cbsa": "31540",
+  "cbsa_title": "Madison, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Winston, NC": {
+  "cbsa": "49180",
+  "cbsa_title": "Winston-Salem, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Deltona, FL": {
+  "cbsa": "19660",
+  "cbsa_title": "Deltona-Daytona Beach-Ormond Beach, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Syracuse, NY": {
+  "cbsa": "45060",
+  "cbsa_title": "Syracuse, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Provo, UT": {
+  "cbsa": "39340",
+  "cbsa_title": "Provo-Orem-Lehi, UT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Toledo, OH": {
+  "cbsa": "45780",
+  "cbsa_title": "Toledo, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wichita, KS": {
+  "cbsa": "48620",
+  "cbsa_title": "Wichita, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Durham, NC": {
+  "cbsa": "20500",
+  "cbsa_title": "Durham-Chapel Hill, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Augusta, GA": {
+  "cbsa": "12260",
+  "cbsa_title": "Augusta-Richmond County, GA-SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Palm Bay, FL": {
+  "cbsa": "37340",
+  "cbsa_title": "Palm Bay-Melbourne-Titusville, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jackson, MS": {
+  "cbsa": "27140",
+  "cbsa_title": "Jackson, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Harrisburg, PA": {
+  "cbsa": "25420",
+  "cbsa_title": "Harrisburg-Carlisle, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Spokane, WA": {
+  "cbsa": "44060",
+  "cbsa_title": "Spokane-Spokane Valley, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Scranton, PA": {
+  "cbsa": "42540",
+  "cbsa_title": "Scranton--Wilkes-Barre, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Chattanooga, TN": {
+  "cbsa": "16860",
+  "cbsa_title": "Chattanooga, TN-GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Modesto, CA": {
+  "cbsa": "33700",
+  "cbsa_title": "Modesto, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lancaster, PA": {
+  "cbsa": "29540",
+  "cbsa_title": "Lancaster, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Portland, ME": {
+  "cbsa": "38860",
+  "cbsa_title": "Portland-South Portland, ME",
+  "rule": "unique first-principal-city + state"
+ },
+ "Youngstown, OH": {
+  "cbsa": "49660",
+  "cbsa_title": "Youngstown-Warren, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lansing, MI": {
+  "cbsa": "29620",
+  "cbsa_title": "Lansing-East Lansing, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fayetteville, AR": {
+  "cbsa": "22220",
+  "cbsa_title": "Fayetteville-Springdale-Rogers, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fayetteville, NC": {
+  "cbsa": "22180",
+  "cbsa_title": "Fayetteville, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lexington, KY": {
+  "cbsa": "30460",
+  "cbsa_title": "Lexington-Fayette, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pensacola, FL": {
+  "cbsa": "37860",
+  "cbsa_title": "Pensacola-Ferry Pass-Brent, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Santa Rosa, CA": {
+  "cbsa": "42220",
+  "cbsa_title": "Santa Rosa-Petaluma, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Reno, NV": {
+  "cbsa": "39900",
+  "cbsa_title": "Reno, NV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Huntsville, AL": {
+  "cbsa": "26620",
+  "cbsa_title": "Huntsville, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Port St. Lucie, FL": {
+  "cbsa": "38940",
+  "cbsa_title": "Port St. Lucie, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lafayette, LA": {
+  "cbsa": "29180",
+  "cbsa_title": "Lafayette, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Myrtle Beach, SC": {
+  "cbsa": "34820",
+  "cbsa_title": "Myrtle Beach-Conway-North Myrtle Beach, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Springfield, MO": {
+  "cbsa": "44180",
+  "cbsa_title": "Springfield, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Visalia, CA": {
+  "cbsa": "47300",
+  "cbsa_title": "Visalia, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Killeen, TX": {
+  "cbsa": "28660",
+  "cbsa_title": "Killeen-Temple, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Asheville, NC": {
+  "cbsa": "11700",
+  "cbsa_title": "Asheville, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "York, PA": {
+  "cbsa": "49620",
+  "cbsa_title": "York-Hanover, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Vallejo, CA": {
+  "cbsa": "46700",
+  "cbsa_title": "Vallejo, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Santa Maria, CA": {
+  "cbsa": "42200",
+  "cbsa_title": "Santa Maria-Santa Barbara, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Salinas, CA": {
+  "cbsa": "41500",
+  "cbsa_title": "Salinas, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Salem, OR": {
+  "cbsa": "41420",
+  "cbsa_title": "Salem, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mobile, AL": {
+  "cbsa": "33660",
+  "cbsa_title": "Mobile, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Reading, PA": {
+  "cbsa": "39740",
+  "cbsa_title": "Reading, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Corpus Christi, TX": {
+  "cbsa": "18580",
+  "cbsa_title": "Corpus Christi, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Brownsville, TX": {
+  "cbsa": "15180",
+  "cbsa_title": "Brownsville-Harlingen, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Manchester, NH": {
+  "cbsa": "31700",
+  "cbsa_title": "Manchester-Nashua, NH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fort Wayne, IN": {
+  "cbsa": "23060",
+  "cbsa_title": "Fort Wayne, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gulfport, MS": {
+  "cbsa": "25060",
+  "cbsa_title": "Gulfport-Biloxi, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Flint, MI": {
+  "cbsa": "22420",
+  "cbsa_title": "Flint, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Peoria, IL": {
+  "cbsa": "37900",
+  "cbsa_title": "Peoria, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Canton, OH": {
+  "cbsa": "15940",
+  "cbsa_title": "Canton-Massillon, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Savannah, GA": {
+  "cbsa": "42340",
+  "cbsa_title": "Savannah, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Anchorage, AK": {
+  "cbsa": "11260",
+  "cbsa_title": "Anchorage, AK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Beaumont, TX": {
+  "cbsa": "13140",
+  "cbsa_title": "Beaumont-Port Arthur, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Shreveport, LA": {
+  "cbsa": "43340",
+  "cbsa_title": "Shreveport-Bossier City, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Trenton, NJ": {
+  "cbsa": "45940",
+  "cbsa_title": "Trenton-Princeton, NJ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Montgomery, AL": {
+  "cbsa": "33860",
+  "cbsa_title": "Montgomery, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Davenport, IA": {
+  "cbsa": "19340",
+  "cbsa_title": "Davenport-Moline-Rock Island, IA-IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tallahassee, FL": {
+  "cbsa": "45220",
+  "cbsa_title": "Tallahassee, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Eugene, OR": {
+  "cbsa": "21660",
+  "cbsa_title": "Eugene-Springfield, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Naples, FL": {
+  "cbsa": "34940",
+  "cbsa_title": "Naples-Marco Island, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ann Arbor, MI": {
+  "cbsa": "11460",
+  "cbsa_title": "Ann Arbor, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ocala, FL": {
+  "cbsa": "36100",
+  "cbsa_title": "Ocala, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hickory, NC": {
+  "cbsa": "25860",
+  "cbsa_title": "Hickory-Lenoir-Morganton, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Huntington, WV": {
+  "cbsa": "26580",
+  "cbsa_title": "Huntington-Ashland, WV-KY-OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fort Collins, CO": {
+  "cbsa": "22660",
+  "cbsa_title": "Fort Collins-Loveland, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rockford, IL": {
+  "cbsa": "40420",
+  "cbsa_title": "Rockford, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lincoln, NE": {
+  "cbsa": "30700",
+  "cbsa_title": "Lincoln, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gainesville, FL": {
+  "cbsa": "23540",
+  "cbsa_title": "Gainesville, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Boulder, CO": {
+  "cbsa": "14500",
+  "cbsa_title": "Boulder, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Green Bay, WI": {
+  "cbsa": "24580",
+  "cbsa_title": "Green Bay, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Columbus, GA": {
+  "cbsa": "17980",
+  "cbsa_title": "Columbus, GA-AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "South Bend, IN": {
+  "cbsa": "43780",
+  "cbsa_title": "South Bend-Mishawaka, IN-MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Spartanburg, SC": {
+  "cbsa": "43900",
+  "cbsa_title": "Spartanburg, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greeley, CO": {
+  "cbsa": "24540",
+  "cbsa_title": "Greeley, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lubbock, TX": {
+  "cbsa": "31180",
+  "cbsa_title": "Lubbock, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Clarksville, TN": {
+  "cbsa": "17300",
+  "cbsa_title": "Clarksville, TN-KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Roanoke, VA": {
+  "cbsa": "40220",
+  "cbsa_title": "Roanoke, VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Evansville, IN": {
+  "cbsa": "21780",
+  "cbsa_title": "Evansville, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kingsport, TN": {
+  "cbsa": "28700",
+  "cbsa_title": "Kingsport-Bristol, TN-VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kennewick, WA": {
+  "cbsa": "28420",
+  "cbsa_title": "Kennewick-Richland, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Utica, NY": {
+  "cbsa": "46540",
+  "cbsa_title": "Utica-Rome, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hagerstown, MD": {
+  "cbsa": "25180",
+  "cbsa_title": "Hagerstown-Martinsburg, MD-WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Duluth, MN": {
+  "cbsa": "20260",
+  "cbsa_title": "Duluth, MN-WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Olympia, WA": {
+  "cbsa": "36500",
+  "cbsa_title": "Olympia-Lacey-Tumwater, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Longview, TX": {
+  "cbsa": "30980",
+  "cbsa_title": "Longview, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wilmington, NC": {
+  "cbsa": "48900",
+  "cbsa_title": "Wilmington, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "San Luis Obispo, CA": {
+  "cbsa": "42020",
+  "cbsa_title": "San Luis Obispo-Paso Robles, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Crestview, FL": {
+  "cbsa": "18880",
+  "cbsa_title": "Crestview-Fort Walton Beach-Destin, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Merced, CA": {
+  "cbsa": "32900",
+  "cbsa_title": "Merced, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Waco, TX": {
+  "cbsa": "47380",
+  "cbsa_title": "Waco, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cedar Rapids, IA": {
+  "cbsa": "16300",
+  "cbsa_title": "Cedar Rapids, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Atlantic City, NJ": {
+  "cbsa": "12100",
+  "cbsa_title": "Atlantic City-Hammonton, NJ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bremerton, WA": {
+  "cbsa": "14740",
+  "cbsa_title": "Bremerton-Silverdale-Port Orchard, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sioux Falls, SD": {
+  "cbsa": "43620",
+  "cbsa_title": "Sioux Falls, SD-MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Santa Cruz, CA": {
+  "cbsa": "42100",
+  "cbsa_title": "Santa Cruz-Watsonville, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Erie, PA": {
+  "cbsa": "21500",
+  "cbsa_title": "Erie, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Norwich, CT": {
+  "cbsa": "35980",
+  "cbsa_title": "Norwich-New London-Willimantic, CT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Amarillo, TX": {
+  "cbsa": "11100",
+  "cbsa_title": "Amarillo, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Laredo, TX": {
+  "cbsa": "29700",
+  "cbsa_title": "Laredo, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tuscaloosa, AL": {
+  "cbsa": "46220",
+  "cbsa_title": "Tuscaloosa, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "College Station, TX": {
+  "cbsa": "17780",
+  "cbsa_title": "College Station-Bryan, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kalamazoo, MI": {
+  "cbsa": "28020",
+  "cbsa_title": "Kalamazoo-Portage, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lynchburg, VA": {
+  "cbsa": "31340",
+  "cbsa_title": "Lynchburg, VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Charleston, WV": {
+  "cbsa": "16620",
+  "cbsa_title": "Charleston, WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Yakima, WA": {
+  "cbsa": "49420",
+  "cbsa_title": "Yakima, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fargo, ND": {
+  "cbsa": "22020",
+  "cbsa_title": "Fargo, ND-MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Binghamton, NY": {
+  "cbsa": "13780",
+  "cbsa_title": "Binghamton, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fort Smith, AR": {
+  "cbsa": "22900",
+  "cbsa_title": "Fort Smith, AR-OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Appleton, WI": {
+  "cbsa": "11540",
+  "cbsa_title": "Appleton, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Topeka, KS": {
+  "cbsa": "45820",
+  "cbsa_title": "Topeka, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Macon, GA": {
+  "cbsa": "31420",
+  "cbsa_title": "Macon-Bibb County, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tyler, TX": {
+  "cbsa": "46340",
+  "cbsa_title": "Tyler, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Barnstable Town, MA": {
+  "cbsa": "12700",
+  "cbsa_title": "Barnstable Town, MA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Daphne, AL": {
+  "cbsa": "19300",
+  "cbsa_title": "Daphne-Fairhope-Foley, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bellingham, WA": {
+  "cbsa": "13380",
+  "cbsa_title": "Bellingham, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Burlington, VT": {
+  "cbsa": "15540",
+  "cbsa_title": "Burlington-South Burlington, VT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rochester, MN": {
+  "cbsa": "40340",
+  "cbsa_title": "Rochester, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lafayette, IN": {
+  "cbsa": "29200",
+  "cbsa_title": "Lafayette-West Lafayette, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Champaign, IL": {
+  "cbsa": "16580",
+  "cbsa_title": "Champaign-Urbana, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Medford, OR": {
+  "cbsa": "32780",
+  "cbsa_title": "Medford, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Charlottesville, VA": {
+  "cbsa": "16820",
+  "cbsa_title": "Charlottesville, VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lake Charles, LA": {
+  "cbsa": "29340",
+  "cbsa_title": "Lake Charles, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Las Cruces, NM": {
+  "cbsa": "29740",
+  "cbsa_title": "Las Cruces, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Chico, CA": {
+  "cbsa": "17020",
+  "cbsa_title": "Chico, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hilton Head Island, SC": {
+  "cbsa": "25940",
+  "cbsa_title": "Hilton Head Island-Bluffton-Port Royal, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Athens, GA": {
+  "cbsa": "12020",
+  "cbsa_title": "Athens-Clarke County, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lake Havasu City, AZ": {
+  "cbsa": "29420",
+  "cbsa_title": "Lake Havasu City-Kingman, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Columbia, MO": {
+  "cbsa": "17860",
+  "cbsa_title": "Columbia, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Springfield, IL": {
+  "cbsa": "44100",
+  "cbsa_title": "Springfield, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Houma, LA": {
+  "cbsa": "26380",
+  "cbsa_title": "Houma-Bayou Cane-Thibodaux, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Monroe, LA": {
+  "cbsa": "33740",
+  "cbsa_title": "Monroe, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Elkhart, IN": {
+  "cbsa": "21140",
+  "cbsa_title": "Elkhart-Goshen, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Johnson City, TN": {
+  "cbsa": "27740",
+  "cbsa_title": "Johnson City, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Yuma, AZ": {
+  "cbsa": "49740",
+  "cbsa_title": "Yuma, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gainesville, GA": {
+  "cbsa": "23580",
+  "cbsa_title": "Gainesville, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jacksonville, NC": {
+  "cbsa": "27340",
+  "cbsa_title": "Jacksonville, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Florence, SC": {
+  "cbsa": "22500",
+  "cbsa_title": "Florence, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hilo, HI": {
+  "cbsa": "25900",
+  "cbsa_title": "Hilo-Kailua, HI",
+  "rule": "unique first-principal-city + state"
+ },
+ "St. Cloud, MN": {
+  "cbsa": "41060",
+  "cbsa_title": "St. Cloud, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Racine, WI": {
+  "cbsa": "39540",
+  "cbsa_title": "Racine-Mount Pleasant, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bend, OR": {
+  "cbsa": "13460",
+  "cbsa_title": "Bend, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Saginaw, MI": {
+  "cbsa": "40980",
+  "cbsa_title": "Saginaw, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Warner Robins, GA": {
+  "cbsa": "47580",
+  "cbsa_title": "Warner Robins, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Terre Haute, IN": {
+  "cbsa": "45460",
+  "cbsa_title": "Terre Haute, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Torrington, CT": {
+  "cbsa": "45860",
+  "cbsa_title": "Torrington, CT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Punta Gorda, FL": {
+  "cbsa": "39460",
+  "cbsa_title": "Punta Gorda, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Billings, MT": {
+  "cbsa": "13740",
+  "cbsa_title": "Billings, MT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Redding, CA": {
+  "cbsa": "39820",
+  "cbsa_title": "Redding, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kingston, NY": {
+  "cbsa": "28740",
+  "cbsa_title": "Kingston, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Panama City, FL": {
+  "cbsa": "37460",
+  "cbsa_title": "Panama City-Panama City Beach, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Joplin, MO": {
+  "cbsa": "27900",
+  "cbsa_title": "Joplin, MO-KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dover, DE": {
+  "cbsa": "20100",
+  "cbsa_title": "Dover, DE",
+  "rule": "unique first-principal-city + state"
+ },
+ "El Centro, CA": {
+  "cbsa": "20940",
+  "cbsa_title": "El Centro, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jackson, TN": {
+  "cbsa": "27180",
+  "cbsa_title": "Jackson, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Yuba City, CA": {
+  "cbsa": "49700",
+  "cbsa_title": "Yuba City, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bowling Green, KY": {
+  "cbsa": "14540",
+  "cbsa_title": "Bowling Green, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "St. George, UT": {
+  "cbsa": "41100",
+  "cbsa_title": "St. George, UT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Muskegon, MI": {
+  "cbsa": "34740",
+  "cbsa_title": "Muskegon-Norton Shores, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Abilene, TX": {
+  "cbsa": "10180",
+  "cbsa_title": "Abilene, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Iowa City, IA": {
+  "cbsa": "26980",
+  "cbsa_title": "Iowa City, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Auburn, AL": {
+  "cbsa": "12220",
+  "cbsa_title": "Auburn-Opelika, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Midland, TX": {
+  "cbsa": "33260",
+  "cbsa_title": "Midland, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bloomington, IL": {
+  "cbsa": "14010",
+  "cbsa_title": "Bloomington, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hattiesburg, MS": {
+  "cbsa": "25620",
+  "cbsa_title": "Hattiesburg, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Oshkosh, WI": {
+  "cbsa": "36780",
+  "cbsa_title": "Oshkosh-Neenah, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Eau Claire, WI": {
+  "cbsa": "20740",
+  "cbsa_title": "Eau Claire, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greenville, NC": {
+  "cbsa": "24780",
+  "cbsa_title": "Greenville, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Burlington, NC": {
+  "cbsa": "15500",
+  "cbsa_title": "Burlington, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Waterloo, IA": {
+  "cbsa": "47940",
+  "cbsa_title": "Waterloo-Cedar Falls, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Coeur d'Alene, ID": {
+  "cbsa": "17660",
+  "cbsa_title": "Coeur d'Alene, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "East Stroudsburg, PA": {
+  "cbsa": "20700",
+  "cbsa_title": "East Stroudsburg, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pueblo, CO": {
+  "cbsa": "39380",
+  "cbsa_title": "Pueblo, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Blacksburg, VA": {
+  "cbsa": "13980",
+  "cbsa_title": "Blacksburg-Christiansburg-Radford, VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wausau, WI": {
+  "cbsa": "48140",
+  "cbsa_title": "Wausau, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kahului, HI": {
+  "cbsa": "27980",
+  "cbsa_title": "Kahului-Wailuku, HI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Janesville, WI": {
+  "cbsa": "27500",
+  "cbsa_title": "Janesville-Beloit, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tupelo, MS": {
+  "cbsa": "46180",
+  "cbsa_title": "Tupelo, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bloomington, IN": {
+  "cbsa": "14020",
+  "cbsa_title": "Bloomington, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Odessa, TX": {
+  "cbsa": "36220",
+  "cbsa_title": "Odessa, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jackson, MI": {
+  "cbsa": "27100",
+  "cbsa_title": "Jackson, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "State College, PA": {
+  "cbsa": "44300",
+  "cbsa_title": "State College, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sebastian, FL": {
+  "cbsa": "42680",
+  "cbsa_title": "Sebastian-Vero Beach-West Vero Corridor, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Decatur, AL": {
+  "cbsa": "19460",
+  "cbsa_title": "Decatur, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Chambersburg, PA": {
+  "cbsa": "16540",
+  "cbsa_title": "Chambersburg, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Vineland, NJ": {
+  "cbsa": "47220",
+  "cbsa_title": "Vineland, NJ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Idaho Falls, ID": {
+  "cbsa": "26820",
+  "cbsa_title": "Idaho Falls, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Grand Junction, CO": {
+  "cbsa": "24300",
+  "cbsa_title": "Grand Junction, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Elizabethtown, KY": {
+  "cbsa": "21060",
+  "cbsa_title": "Elizabethtown, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Niles, MI": {
+  "cbsa": "35660",
+  "cbsa_title": "Niles, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Monroe, MI": {
+  "cbsa": "33780",
+  "cbsa_title": "Monroe, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Santa Fe, NM": {
+  "cbsa": "42140",
+  "cbsa_title": "Santa Fe, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Concord, NH": {
+  "cbsa": "18180",
+  "cbsa_title": "Concord, NH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Alexandria, LA": {
+  "cbsa": "10780",
+  "cbsa_title": "Alexandria, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Traverse City, MI": {
+  "cbsa": "45900",
+  "cbsa_title": "Traverse City, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bangor, ME": {
+  "cbsa": "12620",
+  "cbsa_title": "Bangor, ME",
+  "rule": "unique first-principal-city + state"
+ },
+ "Homosassa Springs, FL": {
+  "cbsa": "26140",
+  "cbsa_title": "Homosassa Springs, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hanford, CA": {
+  "cbsa": "25260",
+  "cbsa_title": "Hanford-Corcoran, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jefferson City, MO": {
+  "cbsa": "27620",
+  "cbsa_title": "Jefferson City, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Florence, AL": {
+  "cbsa": "22520",
+  "cbsa_title": "Florence-Muscle Shoals, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dothan, AL": {
+  "cbsa": "20020",
+  "cbsa_title": "Dothan, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Albany, GA": {
+  "cbsa": "10500",
+  "cbsa_title": "Albany, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sioux City, IA": {
+  "cbsa": "43580",
+  "cbsa_title": "Sioux City, IA-NE-SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wichita Falls, TX": {
+  "cbsa": "48660",
+  "cbsa_title": "Wichita Falls, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Texarkana, TX": {
+  "cbsa": "45500",
+  "cbsa_title": "Texarkana, TX-AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Valdosta, GA": {
+  "cbsa": "46660",
+  "cbsa_title": "Valdosta, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Logan, UT": {
+  "cbsa": "30860",
+  "cbsa_title": "Logan, UT-ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Flagstaff, AZ": {
+  "cbsa": "22380",
+  "cbsa_title": "Flagstaff, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rocky Mount, NC": {
+  "cbsa": "40580",
+  "cbsa_title": "Rocky Mount, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pottsville, PA": {
+  "cbsa": "39060",
+  "cbsa_title": "Pottsville, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dalton, GA": {
+  "cbsa": "19140",
+  "cbsa_title": "Dalton, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lebanon, PA": {
+  "cbsa": "30140",
+  "cbsa_title": "Lebanon, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Morristown, TN": {
+  "cbsa": "34100",
+  "cbsa_title": "Morristown, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Winchester, VA": {
+  "cbsa": "49020",
+  "cbsa_title": "Winchester, VA-WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wheeling, WV": {
+  "cbsa": "48540",
+  "cbsa_title": "Wheeling, WV-OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Morgantown, WV": {
+  "cbsa": "34060",
+  "cbsa_title": "Morgantown, WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "La Crosse, WI": {
+  "cbsa": "29100",
+  "cbsa_title": "La Crosse-Onalaska, WI-MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Napa, CA": {
+  "cbsa": "34900",
+  "cbsa_title": "Napa, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rapid City, SD": {
+  "cbsa": "39660",
+  "cbsa_title": "Rapid City, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sumter, SC": {
+  "cbsa": "44940",
+  "cbsa_title": "Sumter, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Eureka, CA": {
+  "cbsa": "21700",
+  "cbsa_title": "Eureka-Arcata, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Springfield, OH": {
+  "cbsa": "44220",
+  "cbsa_title": "Springfield, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Harrisonburg, VA": {
+  "cbsa": "25500",
+  "cbsa_title": "Harrisonburg, VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Battle Creek, MI": {
+  "cbsa": "12980",
+  "cbsa_title": "Battle Creek, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sherman, TX": {
+  "cbsa": "43300",
+  "cbsa_title": "Sherman-Denison, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Manhattan, KS": {
+  "cbsa": "31740",
+  "cbsa_title": "Manhattan, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Carbondale, IL": {
+  "cbsa": "16060",
+  "cbsa_title": "Carbondale, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Johnstown, PA": {
+  "cbsa": "27780",
+  "cbsa_title": "Johnstown, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jonesboro, AR": {
+  "cbsa": "27860",
+  "cbsa_title": "Jonesboro, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bismarck, ND": {
+  "cbsa": "13900",
+  "cbsa_title": "Bismarck, ND",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hammond, LA": {
+  "cbsa": "25220",
+  "cbsa_title": "Hammond, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pittsfield, MA": {
+  "cbsa": "38340",
+  "cbsa_title": "Pittsfield, MA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mount Vernon, WA": {
+  "cbsa": "34580",
+  "cbsa_title": "Mount Vernon-Anacortes, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jamestown, NY": {
+  "cbsa": "27460",
+  "cbsa_title": "Jamestown-Dunkirk, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Albany, OR": {
+  "cbsa": "10540",
+  "cbsa_title": "Albany, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Glens Falls, NY": {
+  "cbsa": "24020",
+  "cbsa_title": "Glens Falls, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lawton, OK": {
+  "cbsa": "30020",
+  "cbsa_title": "Lawton, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cleveland, TN": {
+  "cbsa": "17420",
+  "cbsa_title": "Cleveland, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sierra Vista, AZ": {
+  "cbsa": "43420",
+  "cbsa_title": "Sierra Vista-Douglas, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ames, IA": {
+  "cbsa": "11180",
+  "cbsa_title": "Ames, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mansfield, OH": {
+  "cbsa": "31900",
+  "cbsa_title": "Mansfield, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Staunton, VA": {
+  "cbsa": "44420",
+  "cbsa_title": "Staunton-Stuarts Draft, VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Augusta, ME": {
+  "cbsa": "12300",
+  "cbsa_title": "Augusta-Waterville, ME",
+  "rule": "unique first-principal-city + state"
+ },
+ "Altoona, PA": {
+  "cbsa": "11020",
+  "cbsa_title": "Altoona, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "New Bern, NC": {
+  "cbsa": "35100",
+  "cbsa_title": "New Bern, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Farmington, NM": {
+  "cbsa": "22140",
+  "cbsa_title": "Farmington, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "St. Joseph, MO": {
+  "cbsa": "41140",
+  "cbsa_title": "St. Joseph, MO-KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "San Angelo, TX": {
+  "cbsa": "41660",
+  "cbsa_title": "San Angelo, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wenatchee, WA": {
+  "cbsa": "48300",
+  "cbsa_title": "Wenatchee-East Wenatchee, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Owensboro, KY": {
+  "cbsa": "36980",
+  "cbsa_title": "Owensboro, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Holland, MI": {
+  "cbsa": "26090",
+  "cbsa_title": "Holland, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lumberton, NC": {
+  "cbsa": "31300",
+  "cbsa_title": "Lumberton, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lawrence, KS": {
+  "cbsa": "29940",
+  "cbsa_title": "Lawrence, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Goldsboro, NC": {
+  "cbsa": "24140",
+  "cbsa_title": "Goldsboro, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Watertown, NY": {
+  "cbsa": "48060",
+  "cbsa_title": "Watertown-Fort Drum, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sheboygan, WI": {
+  "cbsa": "43100",
+  "cbsa_title": "Sheboygan, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Weirton, WV": {
+  "cbsa": "48260",
+  "cbsa_title": "Weirton-Steubenville, WV-OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Missoula, MT": {
+  "cbsa": "33540",
+  "cbsa_title": "Missoula, MT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bozeman, MT": {
+  "cbsa": "14580",
+  "cbsa_title": "Bozeman, MT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Anniston, AL": {
+  "cbsa": "11500",
+  "cbsa_title": "Anniston-Oxford, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Beckley, WV": {
+  "cbsa": "13220",
+  "cbsa_title": "Beckley, WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Williamsport, PA": {
+  "cbsa": "48700",
+  "cbsa_title": "Williamsport, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Brunswick, GA": {
+  "cbsa": "15260",
+  "cbsa_title": "Brunswick-St. Simons, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Twin Falls, ID": {
+  "cbsa": "46300",
+  "cbsa_title": "Twin Falls, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cookeville, TN": {
+  "cbsa": "18260",
+  "cbsa_title": "Cookeville, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Muncie, IN": {
+  "cbsa": "34620",
+  "cbsa_title": "Muncie, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Michigan City, IN": {
+  "cbsa": "33140",
+  "cbsa_title": "Michigan City-La Porte, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Roseburg, OR": {
+  "cbsa": "40700",
+  "cbsa_title": "Roseburg, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lewiston, ME": {
+  "cbsa": "30340",
+  "cbsa_title": "Lewiston-Auburn, ME",
+  "rule": "unique first-principal-city + state"
+ },
+ "Longview, WA": {
+  "cbsa": "31020",
+  "cbsa_title": "Longview-Kelso, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kankakee, IL": {
+  "cbsa": "28100",
+  "cbsa_title": "Kankakee, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bluefield, WV": {
+  "cbsa": "14140",
+  "cbsa_title": "Bluefield, WV-VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Show Low, AZ": {
+  "cbsa": "43320",
+  "cbsa_title": "Show Low, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Richmond, KY": {
+  "cbsa": "40080",
+  "cbsa_title": "Richmond-Berea, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tullahoma, TN": {
+  "cbsa": "46100",
+  "cbsa_title": "Tullahoma-Manchester, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Whitewater, WI": {
+  "cbsa": "48580",
+  "cbsa_title": "Whitewater-Elkhorn, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ithaca, NY": {
+  "cbsa": "27060",
+  "cbsa_title": "Ithaca, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Grand Forks, ND": {
+  "cbsa": "24220",
+  "cbsa_title": "Grand Forks, ND-MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Decatur, IL": {
+  "cbsa": "19500",
+  "cbsa_title": "Decatur, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "LaGrange, GA": {
+  "cbsa": "29300",
+  "cbsa_title": "LaGrange, GA-AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bay City, MI": {
+  "cbsa": "13020",
+  "cbsa_title": "Bay City, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fond du Lac, WI": {
+  "cbsa": "22540",
+  "cbsa_title": "Fond du Lac, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gettysburg, PA": {
+  "cbsa": "23900",
+  "cbsa_title": "Gettysburg, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gadsden, AL": {
+  "cbsa": "23460",
+  "cbsa_title": "Gadsden, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kalispell, MT": {
+  "cbsa": "28060",
+  "cbsa_title": "Kalispell, MT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Danville, VA": {
+  "cbsa": "19260",
+  "cbsa_title": "Danville, VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mankato, MN": {
+  "cbsa": "31860",
+  "cbsa_title": "Mankato, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lima, OH": {
+  "cbsa": "30620",
+  "cbsa_title": "Lima, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Salem, OH": {
+  "cbsa": "41400",
+  "cbsa_title": "Salem, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Truckee, CA": {
+  "cbsa": "46020",
+  "cbsa_title": "Truckee-Grass Valley, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sebring, FL": {
+  "cbsa": "42700",
+  "cbsa_title": "Sebring, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cheyenne, WY": {
+  "cbsa": "16940",
+  "cbsa_title": "Cheyenne, WY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hot Springs, AR": {
+  "cbsa": "26300",
+  "cbsa_title": "Hot Springs, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Adrian, MI": {
+  "cbsa": "10300",
+  "cbsa_title": "Adrian, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Shelby, NC": {
+  "cbsa": "43140",
+  "cbsa_title": "Shelby-Kings Mountain, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dubuque, IA": {
+  "cbsa": "20220",
+  "cbsa_title": "Dubuque, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Meridian, MS": {
+  "cbsa": "32940",
+  "cbsa_title": "Meridian, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pinehurst, NC": {
+  "cbsa": "38240",
+  "cbsa_title": "Pinehurst-Southern Pines, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Paducah, KY": {
+  "cbsa": "37140",
+  "cbsa_title": "Paducah, KY-IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Victoria, TX": {
+  "cbsa": "47020",
+  "cbsa_title": "Victoria, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rome, GA": {
+  "cbsa": "40660",
+  "cbsa_title": "Rome, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sevierville, TN": {
+  "cbsa": "42940",
+  "cbsa_title": "Sevierville, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Moses Lake, WA": {
+  "cbsa": "34180",
+  "cbsa_title": "Moses Lake, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cape Girardeau, MO": {
+  "cbsa": "16020",
+  "cbsa_title": "Cape Girardeau, MO-IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Albertville, AL": {
+  "cbsa": "10700",
+  "cbsa_title": "Albertville, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fairbanks, AK": {
+  "cbsa": "21820",
+  "cbsa_title": "Fairbanks-College, AK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Brainerd, MN": {
+  "cbsa": "14660",
+  "cbsa_title": "Brainerd, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cumberland, MD": {
+  "cbsa": "19060",
+  "cbsa_title": "Cumberland, MD-WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Corvallis, OR": {
+  "cbsa": "18700",
+  "cbsa_title": "Corvallis, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pocatello, ID": {
+  "cbsa": "38540",
+  "cbsa_title": "Pocatello, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Corning, NY": {
+  "cbsa": "18500",
+  "cbsa_title": "Corning, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "New Philadelphia, OH": {
+  "cbsa": "35420",
+  "cbsa_title": "New Philadelphia-Dover, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sunbury, PA": {
+  "cbsa": "44980",
+  "cbsa_title": "Sunbury, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ukiah, CA": {
+  "cbsa": "46380",
+  "cbsa_title": "Ukiah, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hermiston, OR": {
+  "cbsa": "25840",
+  "cbsa_title": "Hermiston-Pendleton, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Clarksburg, WV": {
+  "cbsa": "17220",
+  "cbsa_title": "Clarksburg, WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Parkersburg, WV": {
+  "cbsa": "37620",
+  "cbsa_title": "Parkersburg-Vienna, WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Beaver Dam, WI": {
+  "cbsa": "13180",
+  "cbsa_title": "Beaver Dam, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pine Bluff, AR": {
+  "cbsa": "38220",
+  "cbsa_title": "Pine Bluff, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Grants Pass, OR": {
+  "cbsa": "24420",
+  "cbsa_title": "Grants Pass, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cullman, AL": {
+  "cbsa": "18980",
+  "cbsa_title": "Cullman, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lufkin, TX": {
+  "cbsa": "31260",
+  "cbsa_title": "Lufkin, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Zanesville, OH": {
+  "cbsa": "49780",
+  "cbsa_title": "Zanesville, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Oak Harbor, WA": {
+  "cbsa": "36020",
+  "cbsa_title": "Oak Harbor, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Orangeburg, SC": {
+  "cbsa": "36700",
+  "cbsa_title": "Orangeburg, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Watertown, WI": {
+  "cbsa": "48020",
+  "cbsa_title": "Watertown-Fort Atkinson, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Meadville, PA": {
+  "cbsa": "32740",
+  "cbsa_title": "Meadville, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Elmira, NY": {
+  "cbsa": "21300",
+  "cbsa_title": "Elmira, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Great Falls, MT": {
+  "cbsa": "24500",
+  "cbsa_title": "Great Falls, MT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Laurel, MS": {
+  "cbsa": "29860",
+  "cbsa_title": "Laurel, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Russellville, AR": {
+  "cbsa": "40780",
+  "cbsa_title": "Russellville, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Indiana, PA": {
+  "cbsa": "26860",
+  "cbsa_title": "Indiana, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Midland, MI": {
+  "cbsa": "33220",
+  "cbsa_title": "Midland, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kokomo, IN": {
+  "cbsa": "29020",
+  "cbsa_title": "Kokomo, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bloomsburg, PA": {
+  "cbsa": "14100",
+  "cbsa_title": "Bloomsburg-Berwick, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Opelousas, LA": {
+  "cbsa": "36660",
+  "cbsa_title": "Opelousas, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Helena, MT": {
+  "cbsa": "25740",
+  "cbsa_title": "Helena, MT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Key West, FL": {
+  "cbsa": "28580",
+  "cbsa_title": "Key West-Key Largo, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Talladega, AL": {
+  "cbsa": "45180",
+  "cbsa_title": "Talladega-Sylacauga, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Stillwater, OK": {
+  "cbsa": "44660",
+  "cbsa_title": "Stillwater, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Columbus, IN": {
+  "cbsa": "18020",
+  "cbsa_title": "Columbus, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Athens, TX": {
+  "cbsa": "11980",
+  "cbsa_title": "Athens, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Centralia, WA": {
+  "cbsa": "16500",
+  "cbsa_title": "Centralia, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Manitowoc, WI": {
+  "cbsa": "31820",
+  "cbsa_title": "Manitowoc, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hinesville, GA": {
+  "cbsa": "25980",
+  "cbsa_title": "Hinesville, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "DuBois, PA": {
+  "cbsa": "20180",
+  "cbsa_title": "DuBois, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Warsaw, IN": {
+  "cbsa": "47700",
+  "cbsa_title": "Warsaw, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Plattsburgh, NY": {
+  "cbsa": "38460",
+  "cbsa_title": "Plattsburgh, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Statesboro, GA": {
+  "cbsa": "44340",
+  "cbsa_title": "Statesboro, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Casper, WY": {
+  "cbsa": "16220",
+  "cbsa_title": "Casper, WY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wilson, NC": {
+  "cbsa": "48980",
+  "cbsa_title": "Wilson, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Seneca, SC": {
+  "cbsa": "42860",
+  "cbsa_title": "Seneca, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Minot, ND": {
+  "cbsa": "33500",
+  "cbsa_title": "Minot, ND",
+  "rule": "unique first-principal-city + state"
+ },
+ "Olean, NY": {
+  "cbsa": "36460",
+  "cbsa_title": "Olean, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Chillicothe, OH": {
+  "cbsa": "17060",
+  "cbsa_title": "Chillicothe, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Searcy, AR": {
+  "cbsa": "42620",
+  "cbsa_title": "Searcy, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Grand Island, NE": {
+  "cbsa": "24260",
+  "cbsa_title": "Grand Island, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Port Angeles, WA": {
+  "cbsa": "38820",
+  "cbsa_title": "Port Angeles, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Auburn, NY": {
+  "cbsa": "12180",
+  "cbsa_title": "Auburn, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Huntsville, TX": {
+  "cbsa": "26660",
+  "cbsa_title": "Huntsville, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Keene, NH": {
+  "cbsa": "28300",
+  "cbsa_title": "Keene, NH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Heber, UT": {
+  "cbsa": "25720",
+  "cbsa_title": "Heber, UT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Quincy, IL": {
+  "cbsa": "39500",
+  "cbsa_title": "Quincy, IL-MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sandusky, OH": {
+  "cbsa": "41780",
+  "cbsa_title": "Sandusky, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Findlay, OH": {
+  "cbsa": "22300",
+  "cbsa_title": "Findlay, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Frankfort, KY": {
+  "cbsa": "23180",
+  "cbsa_title": "Frankfort, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Danville, IL": {
+  "cbsa": "19180",
+  "cbsa_title": "Danville, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Aberdeen, WA": {
+  "cbsa": "10140",
+  "cbsa_title": "Aberdeen, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Portsmouth, OH": {
+  "cbsa": "39020",
+  "cbsa_title": "Portsmouth, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Somerset, PA": {
+  "cbsa": "43740",
+  "cbsa_title": "Somerset, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wisconsin Rapids, WI": {
+  "cbsa": "49220",
+  "cbsa_title": "Wisconsin Rapids-Marshfield, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jefferson, GA": {
+  "cbsa": "27600",
+  "cbsa_title": "Jefferson, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kapaa, HI": {
+  "cbsa": "28180",
+  "cbsa_title": "Kapaa, HI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Palatka, FL": {
+  "cbsa": "37260",
+  "cbsa_title": "Palatka, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gallup, NM": {
+  "cbsa": "23700",
+  "cbsa_title": "Gallup, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hobbs, NM": {
+  "cbsa": "26020",
+  "cbsa_title": "Hobbs, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Shawnee, OK": {
+  "cbsa": "43060",
+  "cbsa_title": "Shawnee, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mount Airy, NC": {
+  "cbsa": "34340",
+  "cbsa_title": "Mount Airy, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Stevens Point, WI": {
+  "cbsa": "44620",
+  "cbsa_title": "Stevens Point-Plover, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greeneville, TN": {
+  "cbsa": "24620",
+  "cbsa_title": "Greeneville, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greenwood, SC": {
+  "cbsa": "24940",
+  "cbsa_title": "Greenwood, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lake City, FL": {
+  "cbsa": "29380",
+  "cbsa_title": "Lake City, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Klamath Falls, OR": {
+  "cbsa": "28900",
+  "cbsa_title": "Klamath Falls, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Morehead City, NC": {
+  "cbsa": "33980",
+  "cbsa_title": "Morehead City, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Clearlake, CA": {
+  "cbsa": "17340",
+  "cbsa_title": "Clearlake, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Alamogordo, NM": {
+  "cbsa": "10460",
+  "cbsa_title": "Alamogordo, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Roanoke Rapids, NC": {
+  "cbsa": "40260",
+  "cbsa_title": "Roanoke Rapids, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Farmington, MO": {
+  "cbsa": "22100",
+  "cbsa_title": "Farmington, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Muskogee, OK": {
+  "cbsa": "34780",
+  "cbsa_title": "Muskogee, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Marion, IN": {
+  "cbsa": "31980",
+  "cbsa_title": "Marion, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Faribault, MN": {
+  "cbsa": "22060",
+  "cbsa_title": "Faribault-Northfield, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Richmond, IN": {
+  "cbsa": "39980",
+  "cbsa_title": "Richmond, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Marquette, MI": {
+  "cbsa": "32100",
+  "cbsa_title": "Marquette, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "North Wilkesboro, NC": {
+  "cbsa": "35900",
+  "cbsa_title": "North Wilkesboro, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mount Pleasant, MI": {
+  "cbsa": "34380",
+  "cbsa_title": "Mount Pleasant, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rio Grande City, TX": {
+  "cbsa": "40100",
+  "cbsa_title": "Rio Grande City-Roma, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Marion, OH": {
+  "cbsa": "32020",
+  "cbsa_title": "Marion, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Baraboo, WI": {
+  "cbsa": "12660",
+  "cbsa_title": "Baraboo, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Red Bluff, CA": {
+  "cbsa": "39780",
+  "cbsa_title": "Red Bluff, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Marinette, WI": {
+  "cbsa": "31940",
+  "cbsa_title": "Marinette, WI-MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Roswell, NM": {
+  "cbsa": "40740",
+  "cbsa_title": "Roswell, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Shelton, WA": {
+  "cbsa": "43220",
+  "cbsa_title": "Shelton, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dublin, GA": {
+  "cbsa": "20140",
+  "cbsa_title": "Dublin, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Nacogdoches, TX": {
+  "cbsa": "34860",
+  "cbsa_title": "Nacogdoches, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Somerset, KY": {
+  "cbsa": "43700",
+  "cbsa_title": "Somerset, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Coos Bay, OR": {
+  "cbsa": "18300",
+  "cbsa_title": "Coos Bay-North Bend, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Forest City, NC": {
+  "cbsa": "22580",
+  "cbsa_title": "Forest City, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Martinsville, VA": {
+  "cbsa": "32300",
+  "cbsa_title": "Martinsville, VA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rexburg, ID": {
+  "cbsa": "39940",
+  "cbsa_title": "Rexburg, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lewiston, ID": {
+  "cbsa": "30300",
+  "cbsa_title": "Lewiston, ID-WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Laconia, NH": {
+  "cbsa": "29060",
+  "cbsa_title": "Laconia, NH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Athens, OH": {
+  "cbsa": "11900",
+  "cbsa_title": "Athens, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sanford, NC": {
+  "cbsa": "41820",
+  "cbsa_title": "Sanford, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Enid, OK": {
+  "cbsa": "21420",
+  "cbsa_title": "Enid, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mount Vernon, OH": {
+  "cbsa": "34540",
+  "cbsa_title": "Mount Vernon, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Walla Walla, WA": {
+  "cbsa": "47460",
+  "cbsa_title": "Walla Walla, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Albemarle, NC": {
+  "cbsa": "10620",
+  "cbsa_title": "Albemarle, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hutchinson, KS": {
+  "cbsa": "26740",
+  "cbsa_title": "Hutchinson, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hudson, NY": {
+  "cbsa": "26460",
+  "cbsa_title": "Hudson, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Starkville, MS": {
+  "cbsa": "44260",
+  "cbsa_title": "Starkville, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Carlsbad, NM": {
+  "cbsa": "16100",
+  "cbsa_title": "Carlsbad-Artesia, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gillette, WY": {
+  "cbsa": "23940",
+  "cbsa_title": "Gillette, WY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sturgis, MI": {
+  "cbsa": "44780",
+  "cbsa_title": "Sturgis, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rutland, VT": {
+  "cbsa": "40860",
+  "cbsa_title": "Rutland, VT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Crossville, TN": {
+  "cbsa": "18900",
+  "cbsa_title": "Crossville, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sayre, PA": {
+  "cbsa": "42380",
+  "cbsa_title": "Sayre, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Salina, KS": {
+  "cbsa": "41460",
+  "cbsa_title": "Salina, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Marietta, OH": {
+  "cbsa": "31930",
+  "cbsa_title": "Marietta, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fergus Falls, MN": {
+  "cbsa": "22260",
+  "cbsa_title": "Fergus Falls, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Barre, VT": {
+  "cbsa": "12740",
+  "cbsa_title": "Barre, VT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fremont, OH": {
+  "cbsa": "23380",
+  "cbsa_title": "Fremont, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Oneonta, NY": {
+  "cbsa": "36580",
+  "cbsa_title": "Oneonta, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Columbus, MS": {
+  "cbsa": "18060",
+  "cbsa_title": "Columbus, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Norwalk, OH": {
+  "cbsa": "35940",
+  "cbsa_title": "Norwalk, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Batavia, NY": {
+  "cbsa": "12860",
+  "cbsa_title": "Batavia, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ardmore, OK": {
+  "cbsa": "11620",
+  "cbsa_title": "Ardmore, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Palestine, TX": {
+  "cbsa": "37300",
+  "cbsa_title": "Palestine, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fort Madison, IA": {
+  "cbsa": "22800",
+  "cbsa_title": "Fort Madison, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Charleston, IL": {
+  "cbsa": "16660",
+  "cbsa_title": "Charleston-Mattoon, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Carson City, NV": {
+  "cbsa": "16180",
+  "cbsa_title": "Carson City, NV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Eagle Pass, TX": {
+  "cbsa": "20580",
+  "cbsa_title": "Eagle Pass, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Calhoun, GA": {
+  "cbsa": "15660",
+  "cbsa_title": "Calhoun, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kearney, NE": {
+  "cbsa": "28260",
+  "cbsa_title": "Kearney, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fairmont, WV": {
+  "cbsa": "21900",
+  "cbsa_title": "Fairmont, WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ontario, OR": {
+  "cbsa": "36620",
+  "cbsa_title": "Ontario, OR-ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gaffney, SC": {
+  "cbsa": "23500",
+  "cbsa_title": "Gaffney, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Picayune, MS": {
+  "cbsa": "38100",
+  "cbsa_title": "Picayune, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sterling, IL": {
+  "cbsa": "44580",
+  "cbsa_title": "Sterling, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Branson, MO": {
+  "cbsa": "14700",
+  "cbsa_title": "Branson, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cedar City, UT": {
+  "cbsa": "16260",
+  "cbsa_title": "Cedar City, UT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Waycross, GA": {
+  "cbsa": "48180",
+  "cbsa_title": "Waycross, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Oxford, MS": {
+  "cbsa": "37060",
+  "cbsa_title": "Oxford, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jasper, IN": {
+  "cbsa": "27540",
+  "cbsa_title": "Jasper, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Edwards, CO": {
+  "cbsa": "20780",
+  "cbsa_title": "Edwards, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Durango, CO": {
+  "cbsa": "20420",
+  "cbsa_title": "Durango, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kinston, NC": {
+  "cbsa": "28820",
+  "cbsa_title": "Kinston, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sonora, CA": {
+  "cbsa": "43760",
+  "cbsa_title": "Sonora, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tiffin, OH": {
+  "cbsa": "45660",
+  "cbsa_title": "Tiffin, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Batesville, AR": {
+  "cbsa": "12900",
+  "cbsa_title": "Batesville, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Elko, NV": {
+  "cbsa": "21220",
+  "cbsa_title": "Elko, NV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Danville, KY": {
+  "cbsa": "19220",
+  "cbsa_title": "Danville, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Glasgow, KY": {
+  "cbsa": "23980",
+  "cbsa_title": "Glasgow, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Boone, NC": {
+  "cbsa": "14380",
+  "cbsa_title": "Boone, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Warrensburg, MO": {
+  "cbsa": "47660",
+  "cbsa_title": "Warrensburg, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gloversville, NY": {
+  "cbsa": "24100",
+  "cbsa_title": "Gloversville, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fort Leonard Wood, MO": {
+  "cbsa": "22780",
+  "cbsa_title": "Fort Leonard Wood, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Poplar Bluff, MO": {
+  "cbsa": "38740",
+  "cbsa_title": "Poplar Bluff, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Elizabeth City, NC": {
+  "cbsa": "21020",
+  "cbsa_title": "Elizabeth City, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Payson, AZ": {
+  "cbsa": "37740",
+  "cbsa_title": "Payson, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Athens, TN": {
+  "cbsa": "11940",
+  "cbsa_title": "Athens, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Enterprise, AL": {
+  "cbsa": "21460",
+  "cbsa_title": "Enterprise, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ashland, OH": {
+  "cbsa": "11740",
+  "cbsa_title": "Ashland, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Scottsboro, AL": {
+  "cbsa": "42460",
+  "cbsa_title": "Scottsboro, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Milledgeville, GA": {
+  "cbsa": "33300",
+  "cbsa_title": "Milledgeville, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kerrville, TX": {
+  "cbsa": "28500",
+  "cbsa_title": "Kerrville, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bartlesville, OK": {
+  "cbsa": "12780",
+  "cbsa_title": "Bartlesville, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Platteville, WI": {
+  "cbsa": "38420",
+  "cbsa_title": "Platteville, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Corsicana, TX": {
+  "cbsa": "18620",
+  "cbsa_title": "Corsicana, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greenville, OH": {
+  "cbsa": "24820",
+  "cbsa_title": "Greenville, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rochelle, IL": {
+  "cbsa": "40300",
+  "cbsa_title": "Rochelle, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Douglas, GA": {
+  "cbsa": "20060",
+  "cbsa_title": "Douglas, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Oil City, PA": {
+  "cbsa": "36340",
+  "cbsa_title": "Oil City, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mason City, IA": {
+  "cbsa": "32380",
+  "cbsa_title": "Mason City, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jacksonville, TX": {
+  "cbsa": "27380",
+  "cbsa_title": "Jacksonville, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Galesburg, IL": {
+  "cbsa": "23660",
+  "cbsa_title": "Galesburg, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pahrump, NV": {
+  "cbsa": "37220",
+  "cbsa_title": "Pahrump, NV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Paris, TX": {
+  "cbsa": "37580",
+  "cbsa_title": "Paris, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Winona, MN": {
+  "cbsa": "49100",
+  "cbsa_title": "Winona, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Newport, OR": {
+  "cbsa": "35440",
+  "cbsa_title": "Newport, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Morgan City, LA": {
+  "cbsa": "34020",
+  "cbsa_title": "Morgan City, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Shelbyville, TN": {
+  "cbsa": "43180",
+  "cbsa_title": "Shelbyville, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Amsterdam, NY": {
+  "cbsa": "11220",
+  "cbsa_title": "Amsterdam, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ozark, AL": {
+  "cbsa": "37120",
+  "cbsa_title": "Ozark, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Alice, TX": {
+  "cbsa": "10860",
+  "cbsa_title": "Alice, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gardnerville Ranchos, NV": {
+  "cbsa": "23820",
+  "cbsa_title": "Gardnerville Ranchos, NV-CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Natchez, MS": {
+  "cbsa": "35020",
+  "cbsa_title": "Natchez, MS-LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "New Castle, IN": {
+  "cbsa": "35220",
+  "cbsa_title": "New Castle, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Clovis, NM": {
+  "cbsa": "17580",
+  "cbsa_title": "Clovis, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Norfolk, NE": {
+  "cbsa": "35740",
+  "cbsa_title": "Norfolk, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cadillac, MI": {
+  "cbsa": "15620",
+  "cbsa_title": "Cadillac, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ruston, LA": {
+  "cbsa": "40820",
+  "cbsa_title": "Ruston, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sidney, OH": {
+  "cbsa": "43380",
+  "cbsa_title": "Sidney, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pullman, WA": {
+  "cbsa": "39420",
+  "cbsa_title": "Pullman, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Del Rio, TX": {
+  "cbsa": "19620",
+  "cbsa_title": "Del Rio, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Blackfoot, ID": {
+  "cbsa": "13940",
+  "cbsa_title": "Blackfoot, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Red Wing, MN": {
+  "cbsa": "39860",
+  "cbsa_title": "Red Wing, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Nogales, AZ": {
+  "cbsa": "35700",
+  "cbsa_title": "Nogales, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tahlequah, OK": {
+  "cbsa": "45140",
+  "cbsa_title": "Tahlequah, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kendallville, IN": {
+  "cbsa": "28340",
+  "cbsa_title": "Kendallville, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Montrose, CO": {
+  "cbsa": "33940",
+  "cbsa_title": "Montrose, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cortland, NY": {
+  "cbsa": "18660",
+  "cbsa_title": "Cortland, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mount Sterling, KY": {
+  "cbsa": "34460",
+  "cbsa_title": "Mount Sterling, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Clinton, IA": {
+  "cbsa": "17540",
+  "cbsa_title": "Clinton, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sandpoint, ID": {
+  "cbsa": "41760",
+  "cbsa_title": "Sandpoint, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wapakoneta, OH": {
+  "cbsa": "47540",
+  "cbsa_title": "Wapakoneta, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Plymouth, IN": {
+  "cbsa": "38500",
+  "cbsa_title": "Plymouth, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lewistown, PA": {
+  "cbsa": "30380",
+  "cbsa_title": "Lewistown, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bemidji, MN": {
+  "cbsa": "13420",
+  "cbsa_title": "Bemidji, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bellefontaine, OH": {
+  "cbsa": "13340",
+  "cbsa_title": "Bellefontaine, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Seymour, IN": {
+  "cbsa": "42980",
+  "cbsa_title": "Seymour, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Burley, ID": {
+  "cbsa": "15420",
+  "cbsa_title": "Burley, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Durant, OK": {
+  "cbsa": "20460",
+  "cbsa_title": "Durant, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Moultrie, GA": {
+  "cbsa": "34220",
+  "cbsa_title": "Moultrie, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bogalusa, LA": {
+  "cbsa": "14220",
+  "cbsa_title": "Bogalusa, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cornelia, GA": {
+  "cbsa": "18460",
+  "cbsa_title": "Cornelia, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hillsdale, MI": {
+  "cbsa": "25880",
+  "cbsa_title": "Hillsdale, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Thomasville, GA": {
+  "cbsa": "45620",
+  "cbsa_title": "Thomasville, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Paragould, AR": {
+  "cbsa": "37500",
+  "cbsa_title": "Paragould, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greenville, MS": {
+  "cbsa": "24740",
+  "cbsa_title": "Greenville, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Burlington, IA": {
+  "cbsa": "15460",
+  "cbsa_title": "Burlington, IA-IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Madisonville, KY": {
+  "cbsa": "31580",
+  "cbsa_title": "Madisonville, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Menomonie, WI": {
+  "cbsa": "32860",
+  "cbsa_title": "Menomonie, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Shawano, WI": {
+  "cbsa": "43020",
+  "cbsa_title": "Shawano, WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Vicksburg, MS": {
+  "cbsa": "46980",
+  "cbsa_title": "Vicksburg, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bedford, IN": {
+  "cbsa": "13260",
+  "cbsa_title": "Bedford, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Washington, NC": {
+  "cbsa": "47820",
+  "cbsa_title": "Washington, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Freeport, IL": {
+  "cbsa": "23300",
+  "cbsa_title": "Freeport, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Harrison, AR": {
+  "cbsa": "25460",
+  "cbsa_title": "Harrison, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rolla, MO": {
+  "cbsa": "40620",
+  "cbsa_title": "Rolla, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Coldwater, MI": {
+  "cbsa": "17740",
+  "cbsa_title": "Coldwater, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Marion, NC": {
+  "cbsa": "32000",
+  "cbsa_title": "Marion, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Huntingdon, PA": {
+  "cbsa": "26500",
+  "cbsa_title": "Huntingdon, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ellensburg, WA": {
+  "cbsa": "21260",
+  "cbsa_title": "Ellensburg, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ponca City, OK": {
+  "cbsa": "38620",
+  "cbsa_title": "Ponca City, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lawrenceburg, TN": {
+  "cbsa": "29980",
+  "cbsa_title": "Lawrenceburg, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "McAlester, OK": {
+  "cbsa": "32540",
+  "cbsa_title": "McAlester, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mount Pleasant, TX": {
+  "cbsa": "34420",
+  "cbsa_title": "Mount Pleasant, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Willmar, MN": {
+  "cbsa": "48820",
+  "cbsa_title": "Willmar, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rockingham, NC": {
+  "cbsa": "40460",
+  "cbsa_title": "Rockingham, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Muscatine, IA": {
+  "cbsa": "34700",
+  "cbsa_title": "Muscatine, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lewisburg, PA": {
+  "cbsa": "30260",
+  "cbsa_title": "Lewisburg, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Auburn, IN": {
+  "cbsa": "12140",
+  "cbsa_title": "Auburn, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Duncan, OK": {
+  "cbsa": "20340",
+  "cbsa_title": "Duncan, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sedalia, MO": {
+  "cbsa": "42740",
+  "cbsa_title": "Sedalia, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cedartown, GA": {
+  "cbsa": "16340",
+  "cbsa_title": "Cedartown, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Henderson, NC": {
+  "cbsa": "25780",
+  "cbsa_title": "Henderson, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Aberdeen, SD": {
+  "cbsa": "10100",
+  "cbsa_title": "Aberdeen, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Rock Springs, WY": {
+  "cbsa": "40540",
+  "cbsa_title": "Rock Springs, WY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Garden City, KS": {
+  "cbsa": "23780",
+  "cbsa_title": "Garden City, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Stephenville, TX": {
+  "cbsa": "44500",
+  "cbsa_title": "Stephenville, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Celina, OH": {
+  "cbsa": "16380",
+  "cbsa_title": "Celina, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wilmington, OH": {
+  "cbsa": "48940",
+  "cbsa_title": "Wilmington, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bucyrus, OH": {
+  "cbsa": "15340",
+  "cbsa_title": "Bucyrus, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Alma, MI": {
+  "cbsa": "10940",
+  "cbsa_title": "Alma, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "El Campo, TX": {
+  "cbsa": "20900",
+  "cbsa_title": "El Campo, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mountain Home, AR": {
+  "cbsa": "34260",
+  "cbsa_title": "Mountain Home, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Gainesville, TX": {
+  "cbsa": "23620",
+  "cbsa_title": "Gainesville, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Tifton, GA": {
+  "cbsa": "45700",
+  "cbsa_title": "Tifton, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Blytheville, AR": {
+  "cbsa": "14180",
+  "cbsa_title": "Blytheville, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "McMinnville, TN": {
+  "cbsa": "32660",
+  "cbsa_title": "McMinnville, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Astoria, OR": {
+  "cbsa": "11820",
+  "cbsa_title": "Astoria, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bradford, PA": {
+  "cbsa": "14620",
+  "cbsa_title": "Bradford, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "McComb, MS": {
+  "cbsa": "32620",
+  "cbsa_title": "McComb, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Marshalltown, IA": {
+  "cbsa": "32260",
+  "cbsa_title": "Marshalltown, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Big Rapids, MI": {
+  "cbsa": "13660",
+  "cbsa_title": "Big Rapids, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Austin, MN": {
+  "cbsa": "12380",
+  "cbsa_title": "Austin, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Selinsgrove, PA": {
+  "cbsa": "42780",
+  "cbsa_title": "Selinsgrove, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "West Plains, MO": {
+  "cbsa": "48460",
+  "cbsa_title": "West Plains, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Okeechobee, FL": {
+  "cbsa": "36380",
+  "cbsa_title": "Okeechobee, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Houghton, MI": {
+  "cbsa": "26340",
+  "cbsa_title": "Houghton, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Moscow, ID": {
+  "cbsa": "34140",
+  "cbsa_title": "Moscow, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Clewiston, FL": {
+  "cbsa": "17500",
+  "cbsa_title": "Clewiston, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Riverton, WY": {
+  "cbsa": "40180",
+  "cbsa_title": "Riverton, WY",
+  "rule": "unique first-principal-city + state"
+ },
+ "El Dorado, AR": {
+  "cbsa": "20980",
+  "cbsa_title": "El Dorado, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Selma, AL": {
+  "cbsa": "42820",
+  "cbsa_title": "Selma, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pittsburg, KS": {
+  "cbsa": "38260",
+  "cbsa_title": "Pittsburg, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hannibal, MO": {
+  "cbsa": "25300",
+  "cbsa_title": "Hannibal, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Warren, PA": {
+  "cbsa": "47620",
+  "cbsa_title": "Warren, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Alexandria, MN": {
+  "cbsa": "10820",
+  "cbsa_title": "Alexandria, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Urbana, OH": {
+  "cbsa": "46500",
+  "cbsa_title": "Urbana, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greenwood, MS": {
+  "cbsa": "24900",
+  "cbsa_title": "Greenwood, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cambridge, OH": {
+  "cbsa": "15740",
+  "cbsa_title": "Cambridge, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Williston, ND": {
+  "cbsa": "48780",
+  "cbsa_title": "Williston, ND",
+  "rule": "unique first-principal-city + state"
+ },
+ "Defiance, OH": {
+  "cbsa": "19580",
+  "cbsa_title": "Defiance, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sikeston, MO": {
+  "cbsa": "43460",
+  "cbsa_title": "Sikeston, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Safford, AZ": {
+  "cbsa": "40940",
+  "cbsa_title": "Safford, AZ",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jacksonville, IL": {
+  "cbsa": "27300",
+  "cbsa_title": "Jacksonville, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ada, OK": {
+  "cbsa": "10220",
+  "cbsa_title": "Ada, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Brownwood, TX": {
+  "cbsa": "15220",
+  "cbsa_title": "Brownwood, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Crawfordsville, IN": {
+  "cbsa": "18820",
+  "cbsa_title": "Crawfordsville, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Logansport, IN": {
+  "cbsa": "30900",
+  "cbsa_title": "Logansport, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Scottsbluff, NE": {
+  "cbsa": "42420",
+  "cbsa_title": "Scottsbluff, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Natchitoches, LA": {
+  "cbsa": "35060",
+  "cbsa_title": "Natchitoches, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Newberry, SC": {
+  "cbsa": "35140",
+  "cbsa_title": "Newberry, SC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lock Haven, PA": {
+  "cbsa": "30820",
+  "cbsa_title": "Lock Haven, PA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Centralia, IL": {
+  "cbsa": "16460",
+  "cbsa_title": "Centralia, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Easton, MD": {
+  "cbsa": "20660",
+  "cbsa_title": "Easton, MD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Owatonna, MN": {
+  "cbsa": "36940",
+  "cbsa_title": "Owatonna, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mount Vernon, IL": {
+  "cbsa": "34500",
+  "cbsa_title": "Mount Vernon, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Laramie, WY": {
+  "cbsa": "29660",
+  "cbsa_title": "Laramie, WY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Murray, KY": {
+  "cbsa": "34660",
+  "cbsa_title": "Murray, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fremont, NE": {
+  "cbsa": "23340",
+  "cbsa_title": "Fremont, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bennington, VT": {
+  "cbsa": "13540",
+  "cbsa_title": "Bennington, VT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sault Ste. Marie, MI": {
+  "cbsa": "42300",
+  "cbsa_title": "Sault Ste. Marie, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Campbellsville, KY": {
+  "cbsa": "15820",
+  "cbsa_title": "Campbellsville, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dyersburg, TN": {
+  "cbsa": "20540",
+  "cbsa_title": "Dyersburg, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Escanaba, MI": {
+  "cbsa": "21540",
+  "cbsa_title": "Escanaba, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mayfield, KY": {
+  "cbsa": "32460",
+  "cbsa_title": "Mayfield, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kill Devil Hills, NC": {
+  "cbsa": "28620",
+  "cbsa_title": "Kill Devil Hills, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sulphur Springs, TX": {
+  "cbsa": "44860",
+  "cbsa_title": "Sulphur Springs, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hutchinson, MN": {
+  "cbsa": "26780",
+  "cbsa_title": "Hutchinson, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Coshocton, OH": {
+  "cbsa": "18740",
+  "cbsa_title": "Coshocton, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Huntington, IN": {
+  "cbsa": "26540",
+  "cbsa_title": "Huntington, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "DeRidder, LA": {
+  "cbsa": "19760",
+  "cbsa_title": "DeRidder, LA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Vincennes, IN": {
+  "cbsa": "47180",
+  "cbsa_title": "Vincennes, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bay City, TX": {
+  "cbsa": "13060",
+  "cbsa_title": "Bay City, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "North Platte, NE": {
+  "cbsa": "35820",
+  "cbsa_title": "North Platte, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Peru, IN": {
+  "cbsa": "37940",
+  "cbsa_title": "Peru, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pontiac, IL": {
+  "cbsa": "38700",
+  "cbsa_title": "Pontiac, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lebanon, MO": {
+  "cbsa": "30060",
+  "cbsa_title": "Lebanon, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Newport, TN": {
+  "cbsa": "35460",
+  "cbsa_title": "Newport, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Decatur, IN": {
+  "cbsa": "19540",
+  "cbsa_title": "Decatur, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Vidalia, GA": {
+  "cbsa": "47080",
+  "cbsa_title": "Vidalia, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Brenham, TX": {
+  "cbsa": "14780",
+  "cbsa_title": "Brenham, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Vernal, UT": {
+  "cbsa": "46860",
+  "cbsa_title": "Vernal, UT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ottumwa, IA": {
+  "cbsa": "36900",
+  "cbsa_title": "Ottumwa, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Butte, MT": {
+  "cbsa": "15580",
+  "cbsa_title": "Butte-Silver Bow, MT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Corinth, MS": {
+  "cbsa": "18420",
+  "cbsa_title": "Corinth, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Brookhaven, MS": {
+  "cbsa": "15020",
+  "cbsa_title": "Brookhaven, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Emporia, KS": {
+  "cbsa": "21380",
+  "cbsa_title": "Emporia, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jackson, WY": {
+  "cbsa": "27220",
+  "cbsa_title": "Jackson, WY-ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Big Spring, TX": {
+  "cbsa": "13700",
+  "cbsa_title": "Big Spring, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Effingham, IL": {
+  "cbsa": "20820",
+  "cbsa_title": "Effingham, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dodge City, KS": {
+  "cbsa": "19980",
+  "cbsa_title": "Dodge City, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Watertown, SD": {
+  "cbsa": "47980",
+  "cbsa_title": "Watertown, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Angola, IN": {
+  "cbsa": "11420",
+  "cbsa_title": "Angola, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dixon, IL": {
+  "cbsa": "19940",
+  "cbsa_title": "Dixon, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Laurinburg, NC": {
+  "cbsa": "29900",
+  "cbsa_title": "Laurinburg, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Taos, NM": {
+  "cbsa": "45340",
+  "cbsa_title": "Taos, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Brookings, SD": {
+  "cbsa": "15100",
+  "cbsa_title": "Brookings, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Americus, GA": {
+  "cbsa": "11140",
+  "cbsa_title": "Americus, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Columbus, NE": {
+  "cbsa": "18100",
+  "cbsa_title": "Columbus, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Taylorville, IL": {
+  "cbsa": "45380",
+  "cbsa_title": "Taylorville, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Arcadia, FL": {
+  "cbsa": "11580",
+  "cbsa_title": "Arcadia, FL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lewisburg, TN": {
+  "cbsa": "30280",
+  "cbsa_title": "Lewisburg, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Seneca Falls, NY": {
+  "cbsa": "42900",
+  "cbsa_title": "Seneca Falls, NY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dickinson, ND": {
+  "cbsa": "19860",
+  "cbsa_title": "Dickinson, ND",
+  "rule": "unique first-principal-city + state"
+ },
+ "Washington, IN": {
+  "cbsa": "47780",
+  "cbsa_title": "Washington, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Troy, AL": {
+  "cbsa": "45980",
+  "cbsa_title": "Troy, AL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Malvern, AR": {
+  "cbsa": "31680",
+  "cbsa_title": "Malvern, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Frankfort, IN": {
+  "cbsa": "23140",
+  "cbsa_title": "Frankfort, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Madison, IN": {
+  "cbsa": "31500",
+  "cbsa_title": "Madison, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Brevard, NC": {
+  "cbsa": "14820",
+  "cbsa_title": "Brevard, NC",
+  "rule": "unique first-principal-city + state"
+ },
+ "Susanville, CA": {
+  "cbsa": "45000",
+  "cbsa_title": "Susanville, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Martin, TN": {
+  "cbsa": "32280",
+  "cbsa_title": "Martin, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Plainview, TX": {
+  "cbsa": "38380",
+  "cbsa_title": "Plainview, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cambridge, MD": {
+  "cbsa": "15700",
+  "cbsa_title": "Cambridge, MD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Paris, TN": {
+  "cbsa": "37540",
+  "cbsa_title": "Paris, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Juneau, AK": {
+  "cbsa": "27940",
+  "cbsa_title": "Juneau, AK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Las Vegas, NM": {
+  "cbsa": "29780",
+  "cbsa_title": "Las Vegas, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cleveland, MS": {
+  "cbsa": "17380",
+  "cbsa_title": "Cleveland, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hastings, NE": {
+  "cbsa": "25580",
+  "cbsa_title": "Hastings, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Beeville, TX": {
+  "cbsa": "13300",
+  "cbsa_title": "Beeville, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kingsville, TX": {
+  "cbsa": "28780",
+  "cbsa_title": "Kingsville, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wabash, IN": {
+  "cbsa": "47340",
+  "cbsa_title": "Wabash, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Breckenridge, CO": {
+  "cbsa": "14720",
+  "cbsa_title": "Breckenridge, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Albert Lea, MN": {
+  "cbsa": "10660",
+  "cbsa_title": "Albert Lea, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sheridan, WY": {
+  "cbsa": "43260",
+  "cbsa_title": "Sheridan, WY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Union City, TN": {
+  "cbsa": "46460",
+  "cbsa_title": "Union City, TN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Miami, OK": {
+  "cbsa": "33060",
+  "cbsa_title": "Miami, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Iron Mountain, MI": {
+  "cbsa": "27020",
+  "cbsa_title": "Iron Mountain, MI-WI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jesup, GA": {
+  "cbsa": "27700",
+  "cbsa_title": "Jesup, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "McPherson, KS": {
+  "cbsa": "32700",
+  "cbsa_title": "McPherson, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kirksville, MO": {
+  "cbsa": "28860",
+  "cbsa_title": "Kirksville, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ludington, MI": {
+  "cbsa": "31220",
+  "cbsa_title": "Ludington, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Bainbridge, GA": {
+  "cbsa": "12460",
+  "cbsa_title": "Bainbridge, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Alpena, MI": {
+  "cbsa": "10980",
+  "cbsa_title": "Alpena, MI",
+  "rule": "unique first-principal-city + state"
+ },
+ "Washington Court House, OH": {
+  "cbsa": "47920",
+  "cbsa_title": "Washington Court House, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hays, KS": {
+  "cbsa": "25700",
+  "cbsa_title": "Hays, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fort Morgan, CO": {
+  "cbsa": "22820",
+  "cbsa_title": "Fort Morgan, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Van Wert, OH": {
+  "cbsa": "46780",
+  "cbsa_title": "Van Wert, OH",
+  "rule": "unique first-principal-city + state"
+ },
+ "Kennett, MO": {
+  "cbsa": "28380",
+  "cbsa_title": "Kennett, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Weatherford, OK": {
+  "cbsa": "48220",
+  "cbsa_title": "Weatherford, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mountain Home, ID": {
+  "cbsa": "34300",
+  "cbsa_title": "Mountain Home, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mineral Wells, TX": {
+  "cbsa": "33420",
+  "cbsa_title": "Mineral Wells, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lincoln, IL": {
+  "cbsa": "30660",
+  "cbsa_title": "Lincoln, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Silver City, NM": {
+  "cbsa": "43500",
+  "cbsa_title": "Silver City, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Elkins, WV": {
+  "cbsa": "21180",
+  "cbsa_title": "Elkins, WV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Macomb, IL": {
+  "cbsa": "31380",
+  "cbsa_title": "Macomb, IL",
+  "rule": "unique first-principal-city + state"
+ },
+ "Camden, AR": {
+  "cbsa": "15780",
+  "cbsa_title": "Camden, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Crescent City, CA": {
+  "cbsa": "18860",
+  "cbsa_title": "Crescent City, CA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Thomaston, GA": {
+  "cbsa": "45580",
+  "cbsa_title": "Thomaston, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fredericksburg, TX": {
+  "cbsa": "23240",
+  "cbsa_title": "Fredericksburg, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Toccoa, GA": {
+  "cbsa": "45740",
+  "cbsa_title": "Toccoa, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "The Dalles, OR": {
+  "cbsa": "45520",
+  "cbsa_title": "The Dalles, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Greensburg, IN": {
+  "cbsa": "24700",
+  "cbsa_title": "Greensburg, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "La Grande, OR": {
+  "cbsa": "29260",
+  "cbsa_title": "La Grande, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ottawa, KS": {
+  "cbsa": "36840",
+  "cbsa_title": "Ottawa, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "New Ulm, MN": {
+  "cbsa": "35580",
+  "cbsa_title": "New Ulm, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Lexington, NE": {
+  "cbsa": "30420",
+  "cbsa_title": "Lexington, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Great Bend, KS": {
+  "cbsa": "24460",
+  "cbsa_title": "Great Bend, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Spearfish, SD": {
+  "cbsa": "43940",
+  "cbsa_title": "Spearfish, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Marshall, MN": {
+  "cbsa": "32140",
+  "cbsa_title": "Marshall, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Deming, NM": {
+  "cbsa": "19700",
+  "cbsa_title": "Deming, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mexico, MO": {
+  "cbsa": "33020",
+  "cbsa_title": "Mexico, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fallon, NV": {
+  "cbsa": "21980",
+  "cbsa_title": "Fallon, NV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Altus, OK": {
+  "cbsa": "11060",
+  "cbsa_title": "Altus, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Uvalde, TX": {
+  "cbsa": "46620",
+  "cbsa_title": "Uvalde, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hailey, ID": {
+  "cbsa": "25200",
+  "cbsa_title": "Hailey, ID",
+  "rule": "unique first-principal-city + state"
+ },
+ "Steamboat Springs, CO": {
+  "cbsa": "44460",
+  "cbsa_title": "Steamboat Springs, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Summerville, GA": {
+  "cbsa": "44900",
+  "cbsa_title": "Summerville, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Moberly, MO": {
+  "cbsa": "33620",
+  "cbsa_title": "Moberly, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Middlesborough, KY": {
+  "cbsa": "33180",
+  "cbsa_title": "Middlesborough, KY",
+  "rule": "unique first-principal-city + state"
+ },
+ "Woodward, OK": {
+  "cbsa": "49260",
+  "cbsa_title": "Woodward, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hood River, OR": {
+  "cbsa": "26220",
+  "cbsa_title": "Hood River, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Forrest City, AR": {
+  "cbsa": "22620",
+  "cbsa_title": "Forrest City, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Connersville, IN": {
+  "cbsa": "18220",
+  "cbsa_title": "Connersville, IN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Mitchell, SD": {
+  "cbsa": "33580",
+  "cbsa_title": "Mitchell, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Marshall, MO": {
+  "cbsa": "32180",
+  "cbsa_title": "Marshall, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Brookings, OR": {
+  "cbsa": "15060",
+  "cbsa_title": "Brookings, OR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Yankton, SD": {
+  "cbsa": "49460",
+  "cbsa_title": "Yankton, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Wahpeton, ND": {
+  "cbsa": "47420",
+  "cbsa_title": "Wahpeton, ND-MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Magnolia, AR": {
+  "cbsa": "31620",
+  "cbsa_title": "Magnolia, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Elk City, OK": {
+  "cbsa": "21120",
+  "cbsa_title": "Elk City, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Liberal, KS": {
+  "cbsa": "30580",
+  "cbsa_title": "Liberal, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Worthington, MN": {
+  "cbsa": "49380",
+  "cbsa_title": "Worthington, MN",
+  "rule": "unique first-principal-city + state"
+ },
+ "Oskaloosa, IA": {
+  "cbsa": "36820",
+  "cbsa_title": "Oskaloosa, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pampa, TX": {
+  "cbsa": "37420",
+  "cbsa_title": "Pampa, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Clarksdale, MS": {
+  "cbsa": "17260",
+  "cbsa_title": "Clarksdale, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sterling, CO": {
+  "cbsa": "44540",
+  "cbsa_title": "Sterling, CO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Beatrice, NE": {
+  "cbsa": "13100",
+  "cbsa_title": "Beatrice, NE",
+  "rule": "unique first-principal-city + state"
+ },
+ "Jamestown, ND": {
+  "cbsa": "27420",
+  "cbsa_title": "Jamestown, ND",
+  "rule": "unique first-principal-city + state"
+ },
+ "Grenada, MS": {
+  "cbsa": "24980",
+  "cbsa_title": "Grenada, MS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Maryville, MO": {
+  "cbsa": "32340",
+  "cbsa_title": "Maryville, MO",
+  "rule": "unique first-principal-city + state"
+ },
+ "Arkadelphia, AR": {
+  "cbsa": "11660",
+  "cbsa_title": "Arkadelphia, AR",
+  "rule": "unique first-principal-city + state"
+ },
+ "Dumas, TX": {
+  "cbsa": "20300",
+  "cbsa_title": "Dumas, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Guymon, OK": {
+  "cbsa": "25100",
+  "cbsa_title": "Guymon, OK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Borger, TX": {
+  "cbsa": "14420",
+  "cbsa_title": "Borger, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Pierre, SD": {
+  "cbsa": "38180",
+  "cbsa_title": "Pierre, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Huron, SD": {
+  "cbsa": "26700",
+  "cbsa_title": "Huron, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Storm Lake, IA": {
+  "cbsa": "44740",
+  "cbsa_title": "Storm Lake, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Cordele, GA": {
+  "cbsa": "18380",
+  "cbsa_title": "Cordele, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Evanston, WY": {
+  "cbsa": "21740",
+  "cbsa_title": "Evanston, WY-UT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Raymondville, TX": {
+  "cbsa": "39700",
+  "cbsa_title": "Raymondville, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Port Lavaca, TX": {
+  "cbsa": "38920",
+  "cbsa_title": "Port Lavaca, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Othello, WA": {
+  "cbsa": "36830",
+  "cbsa_title": "Othello, WA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Vineyard Haven, MA": {
+  "cbsa": "47240",
+  "cbsa_title": "Vineyard Haven, MA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Price, UT": {
+  "cbsa": "39220",
+  "cbsa_title": "Price, UT",
+  "rule": "unique first-principal-city + state"
+ },
+ "Los Alamos, NM": {
+  "cbsa": "31060",
+  "cbsa_title": "Los Alamos, NM",
+  "rule": "unique first-principal-city + state"
+ },
+ "Hereford, TX": {
+  "cbsa": "25820",
+  "cbsa_title": "Hereford, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Andrews, TX": {
+  "cbsa": "11380",
+  "cbsa_title": "Andrews, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Spirit Lake, IA": {
+  "cbsa": "44020",
+  "cbsa_title": "Spirit Lake, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Fitzgerald, GA": {
+  "cbsa": "22340",
+  "cbsa_title": "Fitzgerald, GA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Winnemucca, NV": {
+  "cbsa": "49080",
+  "cbsa_title": "Winnemucca, NV",
+  "rule": "unique first-principal-city + state"
+ },
+ "Snyder, TX": {
+  "cbsa": "43660",
+  "cbsa_title": "Snyder, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Spencer, IA": {
+  "cbsa": "43980",
+  "cbsa_title": "Spencer, IA",
+  "rule": "unique first-principal-city + state"
+ },
+ "Atchison, KS": {
+  "cbsa": "11860",
+  "cbsa_title": "Atchison, KS",
+  "rule": "unique first-principal-city + state"
+ },
+ "Vermillion, SD": {
+  "cbsa": "46820",
+  "cbsa_title": "Vermillion, SD",
+  "rule": "unique first-principal-city + state"
+ },
+ "Sweetwater, TX": {
+  "cbsa": "45020",
+  "cbsa_title": "Sweetwater, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Zapata, TX": {
+  "cbsa": "49820",
+  "cbsa_title": "Zapata, TX",
+  "rule": "unique first-principal-city + state"
+ },
+ "Ketchikan, AK": {
+  "cbsa": "28540",
+  "cbsa_title": "Ketchikan, AK",
+  "rule": "unique first-principal-city + state"
+ },
+ "Vernon, TX": {
+  "cbsa": "46900",
+  "cbsa_title": "Vernon, TX",
+  "rule": "unique first-principal-city + state"
+ }
+}

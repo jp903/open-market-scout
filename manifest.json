@@ -1,0 +1,35 @@
+{
+  "manifest_version": "0.2",
+  "name": "open-market-scout",
+  "display_name": "Open Market Scout",
+  "version": "0.1.0",
+  "description": "Free, open-source housing-market indicators for U.S. metros, built from free public data.",
+  "long_description": "Ask how a metro's home values compare with its own income and rent history, how many homes are listed versus before 2020, days on market and price cuts. Six free tools; two paid tools (12-month model estimate and bulk export) need an Agent key.",
+  "author": { "name": "Open Market Scout contributors", "url": "https://github.com/jp903/open-market-scout" },
+  "repository": { "type": "git", "url": "https://github.com/jp903/open-market-scout" },
+  "license": "AGPL-3.0-only",
+  "server": {
+    "type": "node",
+    "entry_point": "dist/src/mcp.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/dist/src/mcp.js"],
+      "env": { "OMS_API_KEY": "${user_config.api_key}", "OMS_HOSTED_URL": "${user_config.hosted_url}" }
+    }
+  },
+  "tools": [
+    { "name": "market_snapshot", "description": "Current indicators for one metro." },
+    { "name": "compare_metros", "description": "Side-by-side indicators for 2-6 metros." },
+    { "name": "rank_metros", "description": "Rank metros on one indicator." },
+    { "name": "metro_history", "description": "Monthly or annual history for a metro." },
+    { "name": "explain_metric", "description": "Definition of a metric." },
+    { "name": "data_sources", "description": "Sources, licenses and vintages." },
+    { "name": "forecast_12m", "description": "Paid: 12-month model estimate with range and backtest." },
+    { "name": "bulk_export", "description": "Paid: government-sourced metro fundamentals and forecasts." }
+  ],
+  "user_config": {
+    "api_key": { "type": "string", "title": "Agent key (optional)", "description": "Only needed for the two paid tools.", "sensitive": true, "required": false },
+    "hosted_url": { "type": "string", "title": "Hosted API URL (optional)", "description": "Base URL of the hosted paid API.", "required": false }
+  },
+  "compatibility": { "runtimes": { "node": ">=20.0.0" } }
+}

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pricing — Open Market Scout</title><meta name="description" content="Free, open-source housing-market map built from free public data.">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="pricing">
+<header><h1>Open Market Scout</h1><nav><a href="index.html">Metros</a><a href="sources.html">Sources</a><a href="pricing.html">Pricing</a><a href="about.html">About</a></nav></header>
+<main>
+<h2>Pricing</h2>
+<div class="banner" id="testbanner" hidden>Test mode, no real charges yet. The payment link is a Stripe test link.</div>
+<div class="plans">
+<div class="card"><h3>Free</h3><p>The map, the table, the open-source code, the static JSON and the six free MCP tools. No key, no sign-up.</p></div>
+<div class="card"><h3>Agent key</h3><p>Adds <code>forecast_12m</code> (model estimate of next-12-month price change with an 80% range and backtest results) and <code>bulk_export</code>, built only from U.S. government data plus the Freddie Mac rate. 10,000 calls per month.</p>
+<p><a class="btn" id="getkey" href="#">Get an Agent key</a> <span class="testlabel">Test mode, no real charges yet</span></p>
+<p class="note">The hosted service is not live yet. Questions: <a class="contact" href="#">contact</a>.</p></div>
+</div>
+<p class="note">Zillow- and Realtor.com-derived figures are never part of paid responses.</p>
+</main>
+<footer>
+<p class="testnote">Paid Agent key: Test mode, no real charges yet.</p>
+<p>Data Provided by Zillow Group · <a href="https://www.realtor.com/research/data/">Realtor.com® Economic Research</a> (https://www.realtor.com/research/data/) · FHFA · U.S. Census Bureau · BEA · BLS · Freddie Mac PMMS via FRED.</p>
+<p>Open Market Scout shows model output and historical data for general information only. It is not investment, tax, or legal advice and not a prediction of any home's value. Figures can be revised or wrong. Code is AGPL-3.0-only; data keeps its owners' terms (see <a href="sources.html">Sources</a>). Not affiliated with or endorsed by Zillow Group or Realtor.com.</p>
+</footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

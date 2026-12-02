@@ -1,0 +1,10 @@
+data/raw/
+data/paid/
+node_modules/
+dist/
+dist-mcpb/
+work/
+scripts/.banned_names
+*.local
+.env*
+private/
